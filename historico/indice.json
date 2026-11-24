@@ -1,0 +1,12 @@
+{
+ "meses": [
+  {
+   "mes": "2026-10",
+   "nome": "Outubro 2026",
+   "dados": "2026-10/dados.json",
+   "painel": "2026-10/painel.html",
+   "guardado_em": "2026-11-23T23:11"
+  }
+ ],
+ "_comentario": "Fechamentos mensais guardados pelo guardar_fechamento.py (Painel de Resultados). Cada mês fica em historico/AAAA-MM/."
+}
