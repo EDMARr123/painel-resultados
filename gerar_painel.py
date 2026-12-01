@@ -85,6 +85,25 @@ def _excelencia_slides_json():
 
 _EXCELENCIA_SLIDES_JSON = _excelencia_slides_json()
 
+# 01/12/2026: bloco LOGÍSTICA da pauta = slides de devolução da equipe GYN (mês fechado, rotina 1311), exportados
+# do PowerPoint Devolucoes_GYN_13slides_v7 (slides 10 a 13) como imagens/logistica/slide1.jpg…
+PASTA_LOGISTICA = os.path.join(PASTA_BASE, "imagens", "logistica")
+
+
+def _logistica_slides_json():
+    if not os.path.isdir(PASTA_LOGISTICA):
+        return "[]"
+    arqs = sorted((f for f in os.listdir(PASTA_LOGISTICA) if f.lower().endswith(".jpg")),
+                  key=lambda f: int("".join(c for c in f if c.isdigit()) or 0))
+    uris = []
+    for f in arqs:
+        with open(os.path.join(PASTA_LOGISTICA, f), "rb") as arq:
+            uris.append("data:image/jpeg;base64," + base64.b64encode(arq.read()).decode("ascii"))
+    return json.dumps(uris)
+
+
+_LOGISTICA_SLIDES_JSON = _logistica_slides_json()
+
 # Prints da Proposta Digital (tirados do app em 06/11/2026, celular 390px),
 # usados no bloco de treinamento que os supervisores apresentam.
 PASTA_PROPOSTA_DIGITAL = os.path.join(PASTA_BASE, "imagens", "proposta_digital")
@@ -838,6 +857,10 @@ const FOTOS_RCAS = new Proxy(FOTOS_RCAS_BASE, { get(t, k) {
 } });
 const EMBLEMAS = __EMBLEMAS_JSON__;
 const EXCELENCIA_SLIDES = __EXCELENCIA_SLIDES_JSON__;
+const LOGISTICA_SLIDES = __LOGISTICA_SLIDES_JSON__;  // devoluções GYN do mês fechado (bloco Logística da pauta)
+function slideLogisticaImagem(uri) {
+  return `<div class="slide imagem-cheia"><img src="${uri}" alt="Logística: devoluções da equipe GYN"></div>`;
+}
 const PROPOSTA_DIGITAL_IMGS = __PROPOSTA_DIGITAL_JSON__;
 
 function normalizarNomeFoto(nome) {
@@ -2071,6 +2094,7 @@ function montarSlidesCompletos(chaveEscolhida) {
     ...supervisoresParaListas.map(sup => slideRecompraEquipe(sup.chave, sup.nome)),
     slideDepartamentosCapa(),
     ...supervisoresParaListas.map(sup => slideEquipeDepartamentos(sup.chave, sup.nome)),
+    ...LOGISTICA_SLIDES.map(slideLogisticaImagem),  // 01/12/2026: Logística (devoluções GYN), na ordem da pauta
     ...(chaveEscolhida ? [] : EXCELENCIA_SLIDES.map(slideExcelenciaImagem)),
     ...supervisoresParaListas.map(sup => slideExcelenciaEquipe(sup.chave, sup.nome)),
     chaveEscolhida ? "" : slideExcelenciaDesafios(),
@@ -2211,6 +2235,7 @@ def gerar_html(dados):
     html = html.replace("__FOTOS_RCAS_JSON__", _FOTOS_RCAS_JSON)
     html = html.replace("__EMBLEMAS_JSON__", _EMBLEMAS_JSON)
     html = html.replace("__EXCELENCIA_SLIDES_JSON__", _EXCELENCIA_SLIDES_JSON)
+    html = html.replace("__LOGISTICA_SLIDES_JSON__", _LOGISTICA_SLIDES_JSON)
     html = html.replace("__PROPOSTA_DIGITAL_JSON__", _PROPOSTA_DIGITAL_JSON)
     html = html.replace("__LOGO_URI__", _LOGO_URI)
     html = html.replace("__LOGO_FRIATO_URI__", _LOGO_FRIATO_URI)
