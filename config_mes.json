@@ -9,5 +9,19 @@
   "supervisor_destaque": {
     "nome": "",
     "motivo": ""
+  },
+  "gv": {
+    "mes": "2026-11",
+    "origem": "111 GV EDMAR (01/12 08:16) + metas 3309 nov; tabela do Edmar 01/12",
+    "meta_financeiro": 11800000.0,
+    "faturamento": 11199339.11,
+    "margem": 0.1238,
+    "positivacao": 3516,
+    "meta_positivacao": 3493,
+    "mix": 2.593,
+    "meta_mix": 2.56,
+    "peso": 910382.77,
+    "preco_medio": 12.3,
+    "meta_margem": 0.135
   }
 }

@@ -1030,6 +1030,34 @@ function slideEvolucaoOperacional() {
     </div>`;
 }
 
+/* 01/12/2026: quadro "GV EDMAR GOIÂNIA" do Edmar (Performance x Meta x Realizado), com o resultado GV do mês
+   (todas as equipes + Telemarketing) — DADOS.gv vem do config_mes.json, conferido com a tabela dele. */
+function slideGvResumo() {
+  const gv = DADOS.gv;
+  if (!gv) return "";
+  const mesNome = (DADOS.mes || "").split(" ")[0].toUpperCase();
+  const brl = v => "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const num = (v, c) => v.toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
+  const linha = (nome, meta, real, pct) => `
+    <tr><td class="mes">${nome}</td><td>${meta}</td><td>${real}</td>
+      <td class="${pct >= 1 ? "pos" : "neg"}" style="font-weight:800;color:var(--${pct >= 1 ? "good" : "bad"})">${num(pct * 100, 2)}%</td></tr>`;
+  return `
+    <div class="slide evolucao">
+      ${logosEvolucao()}
+      <h1 class="evolucao-titulo">GV Edmar Goiânia · ${mesNome}</h1>
+      <table class="tabela-evolucao" style="font-size:clamp(16px,2.1vw,28px);margin-top:30px">
+        <colgroup><col style="width:28%"><col style="width:27%"><col style="width:27%"><col style="width:18%"></colgroup>
+        <thead><tr><th>Performance</th><th>Meta</th><th>Realizado</th><th>%</th></tr></thead>
+        <tbody>
+          ${linha("MIX", num(gv.meta_mix, 2), num(gv.mix, 2), gv.mix / gv.meta_mix)}
+          ${linha("MARGEM", num(gv.meta_margem * 100, 2) + "%", num(gv.margem * 100, 2) + "%", gv.margem / gv.meta_margem)}
+          ${linha("FATURAMENTO", brl(gv.meta_financeiro), brl(gv.faturamento), gv.faturamento / gv.meta_financeiro)}
+          ${linha("POSITIVAÇÃO", num(gv.meta_positivacao, 0), num(gv.positivacao, 0), gv.positivacao / gv.meta_positivacao)}
+        </tbody>
+      </table>
+    </div>`;
+}
+
 function slideResultado4PilaresCapa() {
   const emblemasHtml = SUPERVISORES.map(sup => `
     <button type="button" class="emblema emblema-clicavel" data-sup="${sup.chave}" title="Ver só a equipe ${sup.nome}">
@@ -2006,8 +2034,9 @@ function montarSlidesCompletos(chaveEscolhida) {
     slideNovosColaboradores(),
     slideEvolucaoFaturamento(),
     slideEvolucaoOperacional(),
+    slideGvResumo(),
     slideResultado4PilaresCapa(),
-  ];
+  ].filter(Boolean);
   const blocosTimes = SUPERVISORES.flatMap(slidesBlocoSupervisor);
   // Onde a apresentação continua quando alguém sai do "modo equipe" pelo
   // botão avançar (em vez de "Painel completo") — pula direto pro que vem

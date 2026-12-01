@@ -293,9 +293,17 @@ def main():
     ex._mes_vigente = lambda: nome_mes  # no dia 1º o extrator gravaria no mês do calendário
     _gerente_original = ex._dados_painel_gerente
 
-    def _gerente_portal():  # Evolução Anual com o total do gerente no portal (não a soma RCA a RCA)
+    # 01/12/2026: a Evolução Anual usa o resultado GV EDMAR (todas as equipes + Telemarketing), como em outubro.
+    # Vem do config_mes.json "gv" (do print 111 do GV + metas do 3309), que o Edmar confere na tabela dele;
+    # sem ele, o total do gerente no portal (sem o Telemarketing).
+    gv = cfg.get("gv") if (cfg.get("gv") or {}).get("mes") == mes else None
+
+    def _gerente_portal():
         g = _gerente_original()
         g["meta_financeiro"], g["real_financeiro"] = totais["financeiro"]["meta"], totais["financeiro"]["real"]
+        if gv:
+            g.update(meta_financeiro=gv["meta_financeiro"], real_financeiro=gv["faturamento"], margem_pct=gv["margem"],
+                     cli_atendidos=gv["positivacao"], peso=gv["peso"], preco_medio=gv["preco_medio"])
         return g
     ex._dados_painel_gerente = _gerente_portal
     ex.main()
@@ -319,6 +327,7 @@ def main():
             "positivacao": {"meta": s.get("posMeta") or 0, "real": s.get("posReal") or 0},
         }
     saida["equipes_portal"] = equipes
+    saida["gv"] = gv  # quadro "GV EDMAR GOIÂNIA" (slideGvResumo)
     saida["data_reuniao"] = cfg.get("data_reuniao", "")
     saida["fonte"] = f"Portal T&T · Pilares por Equipes · {d.get('dataInicial')} a {d.get('dataFinal')}"
     json.dump(saida, open(ex.CAMINHO_SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

@@ -6257,10 +6257,10 @@
     },
     {
       "mes": "Novembro",
-      "meta": 11343000,
-      "faturamento": 10753995.708254527,
-      "pct_meta": -0.05192667651815852,
-      "saldo_meta": -589004.2917454727
+      "meta": 11800000.0,
+      "faturamento": 11199339.11,
+      "pct_meta": -0.05090346525423739,
+      "saldo_meta": -600660.8900000006
     },
     {
       "mes": "Dezembro",
@@ -6271,10 +6271,10 @@
     }
   ],
   "evolucao_total_faturamento": {
-    "meta": 153343000.0,
-    "faturamento": 138680954.2984162,
-    "pct_meta": -0.0956160092184436,
-    "saldo_meta": -14662045.701583803
+    "meta": 153800000.0,
+    "faturamento": 139126297.70016167,
+    "pct_meta": -0.09540768725512572,
+    "saldo_meta": -14673702.299838334
   },
   "evolucao_operacional": [
     {
@@ -6369,12 +6369,12 @@
     },
     {
       "mes": "Novembro",
-      "margem_pct": 0.1230300105801219,
-      "peso": 870950.613,
-      "preco_medio": 12.347423088907714,
-      "variacao_pct": -0.0480013038621655,
-      "cli_atendidos": 3379,
-      "cresc_mensal": -121
+      "margem_pct": 0.1238,
+      "peso": 910382.77,
+      "preco_medio": 12.3,
+      "variacao_pct": -0.05165767154973011,
+      "cli_atendidos": 3516,
+      "cresc_mensal": 16
     },
     {
       "mes": "Dezembro",
@@ -6387,12 +6387,12 @@
     }
   ],
   "evolucao_total_operacional": {
-    "margem_pct": 0.12246679365685945,
-    "peso": 12877642.669,
-    "preco_medio": 10.769125830169143,
-    "variacao_pct": 0.020770220869112954,
-    "cli_atendidos": 3570,
-    "cresc_mensal": -191
+    "margem_pct": 0.12253057884852735,
+    "peso": 12917074.826,
+    "preco_medio": 10.770727860159388,
+    "variacao_pct": 0.020922072053022545,
+    "cli_atendidos": 3583,
+    "cresc_mensal": -54
   },
   "excelencia": {
     "periodo": "01/11/2026 a 30/11/2026",
@@ -6882,6 +6882,20 @@
         "real": 488
       }
     }
+  },
+  "gv": {
+    "mes": "2026-11",
+    "origem": "111 GV EDMAR (01/12 08:16) + metas 3309 nov; tabela do Edmar 01/12",
+    "meta_financeiro": 11800000.0,
+    "faturamento": 11199339.11,
+    "margem": 0.1238,
+    "positivacao": 3516,
+    "meta_positivacao": 3493,
+    "mix": 2.593,
+    "meta_mix": 2.56,
+    "peso": 910382.77,
+    "preco_medio": 12.3,
+    "meta_margem": 0.135
   },
   "data_reuniao": "",
   "fonte": "Portal T&T · Pilares por Equipes · 2026-11-01 a 2026-11-30"
