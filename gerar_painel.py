@@ -1663,6 +1663,8 @@ const FORA_COMISSAO_INDUSTRIALIZADO = [];
 function slideComissaoIndustrializado() {
   const ganhadores = (DADOS.rcas_pilares || [])
     .filter(r => !FORA_COMISSAO_INDUSTRIALIZADO.includes(String(r.codigo)))
+    // 01/12/2026: quem o Edmar tirou no mês (config_mes.json "fora_premio") chega com premio 0 — respeita
+    .filter(r => !(r.industrializado && r.industrializado.premio === 0 && (DADOS.fora_premio_industrializado || []).includes(String(r.codigo))))
     .filter(r => r.industrializado && r.industrializado.participacao_pct > 0.2499 && r.industrializado.margem_pct > 0.1799)
     .map(r => ({ r, premio: Math.round(r.industrializado.real) / 100 }))
     .sort((a, b) => b.premio - a.premio);

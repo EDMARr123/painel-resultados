@@ -23,5 +23,12 @@
     "peso": 910382.77,
     "preco_medio": 12.3,
     "meta_margem": 0.135
+  },
+  "fora_premio": {
+    "mes": "2026-11",
+    "industrializado": [
+      "12"
+    ],
+    "motivo": "01/12/2026: Edmar mandou tirar a premiação de Industrializado do Fabiano (12) — comissão oficial (planilha) não paga; SOMA pagava R$ 734,40 pela margem do relatório"
   }
 }

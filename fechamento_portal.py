@@ -316,6 +316,15 @@ def main():
     json.dump({"mes": d, "quinzenas": quinzenas}, open(os.path.join(pasta, "portal.json"), "w", encoding="utf-8"), ensure_ascii=False)
     rcas, deptos, totais = montar(d, quinzenas)
     print(premios_da_soma(rcas, mes))
+    # 01/12/2026: prêmio tirado a pedido do Edmar no mês (config_mes.json "fora_premio": {"mes", "industrializado": [...]})
+    cfg0 = json.load(open(os.path.join(AQUI, "config_mes.json"), encoding="utf-8"))
+    fora = cfg0.get("fora_premio") if (cfg0.get("fora_premio") or {}).get("mes") == mes else {}
+    fora_ind = [str(c) for c in (fora or {}).get("industrializado", [])]
+    for r in rcas:
+        if r["codigo"] in fora_ind:
+            r["industrializado"]["premio"] = 0
+    if fora_ind:
+        print("prêmio de Industrializado tirado (pedido do Edmar):", fora_ind)
     dep_res, msg = departamentos_do_resultado(mes, rcas)
     print(msg)
     if dep_res:
@@ -374,6 +383,7 @@ def main():
         }
     saida["equipes_portal"] = equipes
     saida["gv"] = gv  # quadro "GV EDMAR GOIÂNIA" (slideGvResumo)
+    saida["fora_premio_industrializado"] = fora_ind  # slideComissaoIndustrializado não mostra esses
     saida["excelencia_soma"] = excelencia_soma(saida.get("excelencia"))
     saida["data_reuniao"] = cfg.get("data_reuniao", "")
     saida["fonte"] = f"Portal T&T · Pilares por Equipes · {d.get('dataInicial')} a {d.get('dataFinal')}"

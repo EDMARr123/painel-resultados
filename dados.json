@@ -349,7 +349,7 @@
         "real": 73440.33,
         "participacao_pct": 0.30778355721510947,
         "margem_pct": 0.18535316466851393,
-        "premio": 734.4033000000001
+        "premio": 0
       },
       "thermo": {
         "meta": 8010.0,
@@ -6897,6 +6897,9 @@
     "preco_medio": 12.3,
     "meta_margem": 0.135
   },
+  "fora_premio_industrializado": [
+    "12"
+  ],
   "excelencia_soma": {
     "titulo": "Outubro + Novembro",
     "periodo": "01/10/2026 a 30/11/2026",
