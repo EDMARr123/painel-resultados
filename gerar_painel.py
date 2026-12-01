@@ -1449,7 +1449,9 @@ function excPeriodoTxt() {
 function slideExcelenciaImagem(uri) {
   return `<div class="slide imagem-cheia"><img src="${uri}" alt="Campanha Excelência"></div>`;
 }
-function slideExcelenciaEquipe(chave, nome) {
+// 01/12/2026: exc/periodo/sufixo opcionais para repetir os slides com a soma Outubro + Novembro (EXC_SOMA)
+function slideExcelenciaEquipe(chave, nome, exc = EXC, periodo = excPeriodoTxt(), sufixo = "") {
+  const EXC = exc;
   if (!EXC || !EXC.equipes || !EXC.equipes[chave]) return "";
   const rcas = EXC.equipes[chave].slice().sort((a, b) => b.pts - a.pts);
   const tot = EXC.totais.find(t => t.sup === chave) || { pts: 0, pos: 0, peso: 0 };
@@ -1458,8 +1460,8 @@ function slideExcelenciaEquipe(chave, nome) {
   return `
     <div class="slide evolucao">
       ${logosEvolucao()}
-      <h1 class="recompra-titulo">Excelência · Equipe ${nome}</h1>
-      <p class="exc-sub">${excPeriodoTxt()} · <b>${fmtInt(tot.pts)} pontos</b> · ${lugar}º lugar entre as equipes${meta ? ` · vendido ${fmtInt(tot.peso)} kg de ${fmtInt(meta)} kg (${fmtPct(tot.peso / meta)})` : ""}</p>
+      <h1 class="recompra-titulo"${sufixo ? ' style="font-size:clamp(20px,2.3vw,34px)"' : ""}>Excelência · Equipe ${nome}${sufixo}</h1>
+      <p class="exc-sub">${periodo} · <b>${fmtInt(tot.pts)} pontos</b> · ${lugar}º lugar entre as equipes${meta ? ` · vendido ${fmtInt(tot.peso)} kg de ${fmtInt(meta)} kg (${fmtPct(tot.peso / meta)})` : ""}</p>
       <table class="tabela-excelencia">
         <thead><tr><th>RCA · Vendedor</th><th>Positivações</th><th>Peso (kg)</th><th>Pontos</th></tr></thead>
         <tbody>
@@ -1475,7 +1477,8 @@ function slideExcelenciaEquipe(chave, nome) {
       </table>
     </div>`;
 }
-function slideExcelenciaDesafios() {
+function slideExcelenciaDesafios(exc = EXC, periodo = excPeriodoTxt(), sufixo = "") {
+  const EXC = exc;
   if (!EXC || !EXC.duelos) return "";
   const por = {}; EXC.totais.forEach(t => { por[t.sup] = t; });
   const nomeSup = c => (SUPERVISORES.find(s => s.chave === c) || { nome: c }).nome;
@@ -1499,10 +1502,15 @@ function slideExcelenciaDesafios() {
   return `
     <div class="slide evolucao">
       ${logosEvolucao()}
-      <h1 class="recompra-titulo">Resultado Desafio Excelência</h1>
-      <p class="exc-sub">${excPeriodoTxt()} · supervisor x supervisor, por pontos da campanha</p>
+      <h1 class="recompra-titulo"${sufixo ? ' style="font-size:clamp(20px,2.3vw,34px)"' : ""}>Resultado Desafio Excelência${sufixo}</h1>
+      <p class="exc-sub">${periodo} · supervisor x supervisor, por pontos da campanha</p>
       <div class="exc-duelos">${cards}</div>
     </div>`;
+}
+
+const EXC_SOMA = DADOS.excelencia_soma;
+function excSomaTxt() {
+  return EXC_SOMA ? (EXC_SOMA.titulo || "Soma dos meses") + " · soma dos meses fechados" : "";
 }
 
 function slideRecompraLegenda() {
@@ -2065,6 +2073,9 @@ function montarSlidesCompletos(chaveEscolhida) {
     ...(chaveEscolhida ? [] : EXCELENCIA_SLIDES.map(slideExcelenciaImagem)),
     ...supervisoresParaListas.map(sup => slideExcelenciaEquipe(sup.chave, sup.nome)),
     chaveEscolhida ? "" : slideExcelenciaDesafios(),
+    // 01/12/2026 (pedido do Edmar): depois do resultado de novembro, a soma Outubro + Novembro (sem mexer nos de cima)
+    ...supervisoresParaListas.map(sup => slideExcelenciaEquipe(sup.chave, sup.nome, EXC_SOMA, excSomaTxt(), " · Out + Nov")),
+    chaveEscolhida || !EXC_SOMA ? "" : slideExcelenciaDesafios(EXC_SOMA, excSomaTxt(), " · Out + Nov"),
     ...slidesPropostaDigital(chaveEscolhida),
     slideVendedorDestaqueCapa(),
     slideJantarExclusivo(),

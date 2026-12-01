@@ -148,6 +148,52 @@ def montar(d, quinzenas):
     return rcas, deptos, totais
 
 
+PASTA_PLACAR = os.path.join(os.path.dirname(AQUI), "placar_excelencia")
+MESES_ARQ = ["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
+             "novembro", "dezembro"]
+
+
+def excelencia_soma(atual):
+    """01/12/2026 (pedido do Edmar): soma da Campanha Excelência dos meses fechados anteriores
+    (placar_excelencia/resultado_<mês>_fechado.json) + o mês do fechamento, no mesmo formato do resultado.json,
+    para os slides "· Out + Nov" depois dos de novembro. Mesma conta do botão "Out + Nov" do placar: cada equipe
+    soma os vendedores que teve em cada mês; meta da equipe = soma das metas."""
+    if not atual:
+        return None
+    ini_atual = atual["periodo"][:10]
+    mes_atual = int(ini_atual[3:5])
+    meses = []
+    for i, nome in enumerate(MESES_ARQ, 1):
+        arq = os.path.join(PASTA_PLACAR, f"resultado_{nome}_fechado.json")
+        if i < mes_atual and os.path.exists(arq):
+            r = json.load(open(arq, encoding="utf-8"))
+            if r["periodo"][6:10] == ini_atual[6:10]:
+                meses.append((i, r))
+    if not meses:
+        return None
+    meses.append((mes_atual, atual))
+    equipes, metas = {}, {}
+    for _, r in meses:
+        for sup, lista in r["equipes"].items():
+            dest = equipes.setdefault(sup, {})
+            for v in lista:
+                x = dest.setdefault(v["cod"], {"cod": v["cod"], "nome": v["nome"], "pts": 0, "pos": 0, "peso": 0})
+                x["pts"] += v.get("pts") or 0
+                x["pos"] += v.get("pos") or 0
+                x["peso"] += v.get("peso") or 0
+                x["nome"] = v["nome"]
+        for sup, m in (r.get("meta_sup") or {}).items():
+            metas[sup] = metas.get(sup, 0) + (m or 0)
+    totais = sorted(({"sup": s, "pts": sum(v["pts"] for v in d.values()), "pos": sum(v["pos"] for v in d.values()),
+                      "peso": sum(v["peso"] for v in d.values()), "n": len(d)} for s, d in equipes.items()),
+                    key=lambda t: -t["pts"])
+    nomes = " + ".join(MESES_PT[i - 1] for i, _ in meses)
+    return {"titulo": nomes, "periodo": meses[0][1]["periodo"][:10] + " a " + atual["periodo"][-10:], "fechado": True,
+            "meta_kg": sum(r.get("meta_kg") or 0 for _, r in meses), "peso_total": sum(r.get("peso_total") or 0 for _, r in meses),
+            "meta_sup": metas, "duelos": atual.get("duelos"),
+            "equipes": {s: list(d.values()) for s, d in equipes.items()}, "totais": totais}
+
+
 CAMINHO_SOMA = r"C:\Users\edmar\Desktop\CONTAR 4 PILARES\SOMA NAO SALVA ENCIMA.xlsx"
 
 
@@ -328,6 +374,7 @@ def main():
         }
     saida["equipes_portal"] = equipes
     saida["gv"] = gv  # quadro "GV EDMAR GOIÂNIA" (slideGvResumo)
+    saida["excelencia_soma"] = excelencia_soma(saida.get("excelencia"))
     saida["data_reuniao"] = cfg.get("data_reuniao", "")
     saida["fonte"] = f"Portal T&T · Pilares por Equipes · {d.get('dataInicial')} a {d.get('dataFinal')}"
     json.dump(saida, open(ex.CAMINHO_SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
