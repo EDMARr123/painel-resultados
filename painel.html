@@ -768,10 +768,11 @@ function slideCronograma() {
     ["RESULTADO RECOMPRA", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:51 HS"],
     ["VENDA DE DEPARTAMENTOS", "SUPERVISORES", "PROJEÇÃO", "06 MINUTOS - 08:57 HS"],
     ["LOGISTICA", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 09:02 HS"],
-    ["PREMIAÇÃO EXCELÊNCIA (CAMPANHA E RESULTADOS)", "SUPERVISORES", "PROJEÇÃO", "08 MINUTOS - 09:10 HS"],
-    ["PROPOSTA DIGITAL", "SUPERVISORES", "PROJEÇÃO", "08 MINUTOS - 09:18 HS"],
-    ["VENDEDOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 09:23 HS"],
-    ["SUPERVISOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 09:28 HS"],
+    // 01/12/2026: Proposta Digital saiu da reunião; os 8 min foram para Excelência (+4, ganhou a soma Out + Nov)
+    // e para Vendedor/Supervisor Destaque (+2 cada) — continua terminando 09:30
+    ["PREMIAÇÃO EXCELÊNCIA (CAMPANHA E RESULTADOS)", "SUPERVISORES", "PROJEÇÃO", "12 MINUTOS - 09:14 HS"],
+    ["VENDEDOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "07 MINUTOS - 09:21 HS"],
+    ["SUPERVISOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "07 MINUTOS - 09:28 HS"],
     ["ENCERRAMENTO", "SUPERVISORES", "PROJEÇÃO", "02 MINUTOS - 09:30 HS"],
   ].map(([oque, quem, como, tempo]) => `
     <tr><td>${oque}</td><td>${quem}</td><td>${como}</td><td>${tempo}</td><td></td></tr>`).join("");
@@ -1959,7 +1960,7 @@ function montarSlidesCompletos(chaveEscolhida) {
     // 01/12/2026 (pedido do Edmar): depois do resultado de novembro, a soma Outubro + Novembro (sem mexer nos de cima)
     ...supervisoresParaListas.map(sup => slideExcelenciaEquipe(sup.chave, sup.nome, EXC_SOMA, excSomaTxt(), " · Out + Nov")),
     chaveEscolhida || !EXC_SOMA ? "" : slideExcelenciaDesafios(EXC_SOMA, excSomaTxt(), " · Out + Nov"),
-    ...slidesPropostaDigital(chaveEscolhida),
+    // ...slidesPropostaDigital(chaveEscolhida),  // fora a pedido do Edmar (01/12/2026: "retire a proposta digital")
     slideVendedorDestaqueCapa(),
     slideJantarExclusivo(),
     slidePremioAmbiente(),
