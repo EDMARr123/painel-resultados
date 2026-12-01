@@ -822,7 +822,20 @@ h1, h2, .eyebrow, .destaque-nome, .capa-linha {
 <script>
 const DADOS = __DADOS_JSON__;
 const FOTOS_SUPERVISORES = __FOTOS_SUPERVISORES_JSON__;
-const FOTOS_RCAS = __FOTOS_RCAS_JSON__;
+const FOTOS_RCAS_BASE = __FOTOS_RCAS_JSON__;
+// 01/12/2026: no fechamento pelo portal os nomes vêm inteiros ("MARCEL HENRIQUE", "FERNANDO O.", "EDGARD") e as
+// fotos têm o nome da SOMA ("MARCEL HENRIQU", "FERNANDO OLIVE", "EDGARD MARLON"). Sem a foto exata, procura pelo
+// começo do nome (sem ponto, nos dois sentidos), só com 6+ letras e só se achar UMA foto ("LUCAS" não pega ninguém).
+const FOTOS_RCAS = new Proxy(FOTOS_RCAS_BASE, { get(t, k) {
+  if (typeof k !== "string" || k in t) return t[k];
+  const n = s => s.replace(/\./g, "").replace(/\s+/g, " ").trim();
+  const alvo = n(k);
+  const achou = Object.keys(t).filter(c => {
+    const cc = n(c), curto = cc.length < alvo.length ? cc : alvo;
+    return curto.length >= 6 && (cc.startsWith(alvo) || alvo.startsWith(cc));
+  });
+  return achou.length === 1 ? t[achou[0]] : undefined;
+} });
 const EMBLEMAS = __EMBLEMAS_JSON__;
 const EXCELENCIA_SLIDES = __EXCELENCIA_SLIDES_JSON__;
 const PROPOSTA_DIGITAL_IMGS = __PROPOSTA_DIGITAL_JSON__;
@@ -862,20 +875,21 @@ function slideEncerramento() {
 
 function slideCronograma() {
   const pauta = [
-    ["INICIO REUNIÃO", "SUPERVISORES", "VERBAL", "03 MINUTOS - 08:03 HS"],
-    ["APRESENTAÇÃO RESULTADOS ANUAL", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 08:08 HS"],
-    ["APRESENTAÇÃO RESULTADOS MENSAL", "SUPERVISORES", "PROJEÇÃO", "15 MINUTOS - 08:23 HS"],
-    ["PREMIAÇÃO THERMO", "SUPERVISORES", "PROJEÇÃO", "03 MINUTOS - 08:26 HS"],
-    ["PREMIAÇÃO INDUSTRIALIZADO", "SUPERVISORES", "PROJEÇÃO", "03 MINUTOS - 08:29 HS"],
-    ["POSITIVAÇÃO DIA 15 E DIA 30", "SUPERVISORES", "PROJEÇÃO", "03 MINUTOS - 08:32 HS"],
-    ["RESULTADO RECOMPRA", "SUPERVISORES", "PROJEÇÃO", "03 MINUTOS - 08:35 HS"],
-    ["VENDA DE DEPARTAMENTOS", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:39 HS"],
-    ["LOGISTICA", "SUPERVISORES", "PROJEÇÃO", "03 MINUTOS - 08:42 HS"],
-    ["PREMIAÇÃO EXCELÊNCIA (CAMPANHA E RESULTADOS)", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 08:47 HS"],
-    ["PROPOSTA DIGITAL", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 08:52 HS"],
-    ["VENDEDOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "03 MINUTOS - 08:55 HS"],
-    ["SUPERVISOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "03 MINUTOS - 08:58 HS"],
-    ["ENCERRAMENTO", "SUPERVISORES", "PROJEÇÃO", "02 MINUTOS - 09:00 HS"],
+    // 01/12/2026: reunião passou para 08:00 às 09:30 (90 min) — tempos de 05/11 aumentados na mesma proporção (×1,5)
+    ["INICIO REUNIÃO", "SUPERVISORES", "VERBAL", "05 MINUTOS - 08:05 HS"],
+    ["APRESENTAÇÃO RESULTADOS ANUAL", "SUPERVISORES", "PROJEÇÃO", "08 MINUTOS - 08:13 HS"],
+    ["APRESENTAÇÃO RESULTADOS MENSAL", "SUPERVISORES", "PROJEÇÃO", "22 MINUTOS - 08:35 HS"],
+    ["PREMIAÇÃO THERMO", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:39 HS"],
+    ["PREMIAÇÃO INDUSTRIALIZADO", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:43 HS"],
+    ["POSITIVAÇÃO DIA 15 E DIA 30", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:47 HS"],
+    ["RESULTADO RECOMPRA", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:51 HS"],
+    ["VENDA DE DEPARTAMENTOS", "SUPERVISORES", "PROJEÇÃO", "06 MINUTOS - 08:57 HS"],
+    ["LOGISTICA", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 09:02 HS"],
+    ["PREMIAÇÃO EXCELÊNCIA (CAMPANHA E RESULTADOS)", "SUPERVISORES", "PROJEÇÃO", "08 MINUTOS - 09:10 HS"],
+    ["PROPOSTA DIGITAL", "SUPERVISORES", "PROJEÇÃO", "08 MINUTOS - 09:18 HS"],
+    ["VENDEDOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 09:23 HS"],
+    ["SUPERVISOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 09:28 HS"],
+    ["ENCERRAMENTO", "SUPERVISORES", "PROJEÇÃO", "02 MINUTOS - 09:30 HS"],
   ].map(([oque, quem, como, tempo]) => `
     <tr><td>${oque}</td><td>${quem}</td><td>${como}</td><td>${tempo}</td><td></td></tr>`).join("");
   return `
@@ -888,8 +902,8 @@ function slideCronograma() {
           <img src="__LOGO_FRIATO_URI__" alt="Friato Alimentos">
         </div>
         <div class="cronograma-linha2">
-          <div class="data">DATA: 07/11/2026</div>
-          <div class="horario">HORÁRIO: (08:00 AS 09:00 HS)</div>
+          <div class="data">DATA: ${DADOS.data_reuniao || "A DEFINIR"}</div>
+          <div class="horario">HORÁRIO: (08:00 AS 09:30 HS)</div>
         </div>
         <div class="cronograma-linha3">
           <div class="meet">ONLINE · GOOGLE MEET</div>
@@ -1196,7 +1210,53 @@ function slideDepartamentosCapa() {
 
 const CATEGORIAS_DEPARTAMENTOS = ["bacon", "bovino", "batata", "suino", "calabresa", "paes", "frescais", "lacteos", "thermo"];
 
+/* 01/12/2026 (fechamento de novembro pelo portal): o portal mede departamento em R$ (meta x vendido de cada
+   vendedor), não em clientes por categoria. Com DADOS.departamentos_fonte === "portal" cada célula mostra o %
+   da meta do departamento (verde = bateu) e a linha de cima mostra a meta da equipe. */
+function fmtMilReais(v) { return "R$ " + (v / 1000).toLocaleString("pt-BR", { maximumFractionDigits: 0 }) + " mil"; }
+
+function slideEquipeDepartamentosPortal(supervisorChave, supervisorNome) {
+  const rcas = (DADOS.rcas_departamentos || []).filter(r => r.supervisor === supervisorChave);
+  if (!rcas.length) return "";
+  const cats = DADOS.departamentos_categorias || [];
+  const pctCel = (real, meta) => meta ? Math.round(real / meta * 100) + "%" : "–";
+  const soma = (c, campo) => rcas.reduce((s, r) => s + ((r.categorias[c] || {})[campo] || 0), 0);
+  const linhaHtml = r => `
+    <tr>
+      <td class="nome-col">${r.codigo} - ${r.nome}</td>
+      ${cats.map(([c]) => {
+        const cat = r.categorias[c] || { meta: 0, real: 0, bateu: false };
+        return `<td class="${cat.bateu ? "bateu" : "nao-bateu"}">${pctCel(cat.real, cat.meta)}</td>`;
+      }).join("")}
+    </tr>`;
+  return `
+    <div class="slide evolucao">
+      ${logosEvolucao()}
+      <h1 class="recompra-titulo">Equipe ${supervisorNome} · Departamentos (% da meta)</h1>
+      <table class="tabela-departamentos">
+        <thead>
+          <tr class="linha-minimo">
+            <th class="corner">Meta da equipe</th>
+            ${cats.map(([c]) => `<th>${fmtMilReais(soma(c, "meta"))}</th>`).join("")}
+          </tr>
+          <tr class="linha-categoria">
+            <th class="corner">RCA · Vendedor</th>
+            ${cats.map(([, rotulo]) => `<th>${rotulo}</th>`).join("")}
+          </tr>
+        </thead>
+        <tbody>
+          ${rcas.map(linhaHtml).join("")}
+          <tr class="total">
+            <td class="nome-col">EQUIPE</td>
+            ${cats.map(([c]) => `<td>${pctCel(soma(c, "real"), soma(c, "meta"))}</td>`).join("")}
+          </tr>
+        </tbody>
+      </table>
+    </div>`;
+}
+
 function slideEquipeDepartamentos(supervisorChave, supervisorNome) {
+  if (DADOS.departamentos_fonte === "portal") return slideEquipeDepartamentosPortal(supervisorChave, supervisorNome);
   const rcas = (DADOS.rcas_departamentos || []).filter(r => r.supervisor === supervisorChave);
   if (!rcas.length) return "";
   const primeira = rcas[0].categorias;
@@ -1526,7 +1586,8 @@ function slideComissaoThermo() {
    sobre o valor vendido de industrializado. Calculado aqui pela regra. */
 // Codusu tirados da Comissão Extra de 1% Industrializado por decisão do Edmar,
 // mesmo batendo a regra (05/11/2026: 45 TIAGO, margem 18,00% em outubro).
-const FORA_COMISSAO_INDUSTRIALIZADO = ["45"];
+// 01/12/2026: o Edmar liberou o Tiago ("pode rodar normal") — lista vazia a partir de novembro.
+const FORA_COMISSAO_INDUSTRIALIZADO = [];
 
 function slideComissaoIndustrializado() {
   const ganhadores = (DADOS.rcas_pilares || [])
@@ -1861,7 +1922,7 @@ function badgeSupervisor(supervisor) {
 function slideSupervisorResultadoReveal(supervisor) {
   const corpo = supervisor
     ? tabelaResultado(supervisor)
-    : `<div class="resultado-vazio">Nenhuma equipe bateu os 4 pilares ainda este mês</div>`;
+    : `<div class="resultado-vazio">Nenhuma equipe bateu os 4 pilares neste mês</div>`;
   return `
     <div class="slide resultado-onda-slide"><div class="resultado-onda-inner">
       ${resultadoCabecalho("Resultado")}

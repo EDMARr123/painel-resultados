@@ -6,6 +6,13 @@
    "dados": "2026-10/dados.json",
    "painel": "2026-10/painel.html",
    "guardado_em": "2026-11-23T23:11"
+  },
+  {
+   "mes": "2026-11",
+   "nome": "Novembro 2026",
+   "dados": "2026-11/dados.json",
+   "painel": "2026-11/painel.html",
+   "guardado_em": "2026-12-01T10:01"
   }
  ],
  "_comentario": "Fechamentos mensais guardados pelo guardar_fechamento.py (Painel de Resultados). Cada mês fica em historico/AAAA-MM/."

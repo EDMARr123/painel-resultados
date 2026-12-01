@@ -73,10 +73,10 @@
     },
     {
       "mes": "Novembro",
-      "meta": 16000000.0,
-      "faturamento": null,
-      "pct_meta": null,
-      "saldo_meta": null
+      "meta": 11343000,
+      "faturamento": 10755088.908254528,
+      "pct_meta": -0.051830299898216636,
+      "saldo_meta": -587911.0917454716
     },
     {
       "mes": "Dezembro",
@@ -87,10 +87,10 @@
     }
   ],
   "total_faturamento": {
-    "meta": 142000000.0,
-    "faturamento": 127926958.59016168,
-    "pct_meta": -0.09910592542139662,
-    "saldo_meta": -14073041.409838319
+    "meta": 153343000.0,
+    "faturamento": 138682047.49841622,
+    "pct_meta": -0.09560888010267043,
+    "saldo_meta": -14660952.501583785
   },
   "operacional": [
     {
@@ -185,12 +185,12 @@
     },
     {
       "mes": "Novembro",
-      "margem_pct": null,
-      "peso": null,
-      "preco_medio": null,
-      "variacao_pct": null,
-      "cli_atendidos": null,
-      "cresc_mensal": null
+      "margem_pct": 0.1230300105801219,
+      "peso": 870950.613,
+      "preco_medio": 12.347423088907714,
+      "variacao_pct": -0.0480013038621655,
+      "cli_atendidos": 3379,
+      "cresc_mensal": -121
     },
     {
       "mes": "Dezembro",
@@ -203,11 +203,11 @@
     }
   ],
   "total_operacional": {
-    "margem_pct": 0.12241944763658089,
-    "peso": 12006692.056,
-    "preco_medio": 10.654638096280136,
-    "variacao_pct": 0.009918302964941672,
-    "cli_atendidos": 3590,
-    "cresc_mensal": -70
+    "margem_pct": 0.12246679809657422,
+    "peso": 12877642.669,
+    "preco_medio": 10.76921072148257,
+    "variacao_pct": 0.020778267439106157,
+    "cli_atendidos": 3570,
+    "cresc_mensal": -191
   }
 }

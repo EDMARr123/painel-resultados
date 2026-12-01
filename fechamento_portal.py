@@ -1,0 +1,191 @@
+r"""Fechamento do mês pelo PORTAL (app Pilares por Equipes), sem a SOMA nem os relatórios .xls.
+
+Pedido do Edmar em 01/12/2026 (fechamento de novembro): "pega os resultados do portal, lá tem tudo".
+
+O que faz:
+1. Baixa do portal o mês fechado (manager-dashboard?mes=AAAA-MM) e as duas quinzenas do desafio de
+   positivação (&desafio=<início>), filial 1, gerente 2.
+2. Monta, no MESMO formato do painel_pilares/dados.json e totais_gerais.json, os arquivos
+   fonte_portal/AAAA-MM/pilares.json e totais.json, com as regras da SOMA (aba SOMAR 4 PILARES):
+     - pilares atingidos = positivação + margem + mix + tendência (>= 100%)
+     - Industrializado: participação > 24,99% e margem > 17,99% -> 1% do vendido
+     - Thermo: participação > 3% e margem > 15% -> 2% do vendido
+     - Recompra: clientes com 1 pedido só / positivados < 20,01% -> R$ 150
+     - Positivação dia 15 / dia 30: desafio do portal (bater a meta de positivação dentro da quinzena;
+       quem perdeu a 1ª fica fora da 2ª, "refazer do dia 16 a 30") -> R$ 150 cada
+3. Departamentos: o portal mede em R$ (meta x vendido por departamento), não em clientes por categoria como
+   o RESULTADO.xlsx. Grava fonte_portal/AAAA-MM/departamentos.json com os departamentos do portal e o
+   gerar_painel.py mostra o % da meta de cada um (dados.json: departamentos_fonte = "portal").
+4. Roda o extrair_dados.py do Painel de Resultados apontando para esses arquivos e com o mês forçado
+   (no dia 1º o extrator gravaria no mês do calendário). Não mexe na SOMA, no RESULTADO nem nos outros painéis.
+
+Uso:  python fechamento_portal.py 2026-11 "Novembro 2026" [DD/MM/AAAA da reunião]
+Depois: python gerar_painel.py ; python guardar_fechamento.py ; git push
+"""
+import json
+import os
+import sys
+import time
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, r"C:\Drivers\PainelComercial")
+sys.path.insert(0, AQUI)
+
+MESES_PT = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+            "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"]
+
+# departamentos do portal que entram nos slides de Departamentos (codepto, chave, rótulo) — os não-frango,
+# no lugar das categorias do RESULTADO.xlsx (bacon, calabresa e frescais estão dentro de Industrializados)
+DEPARTAMENTOS = [(3, "industrializado", "Industr. Friato"), (4, "ind_diversos", "Industr. Diversos"),
+                 (6, "thermo", "Thermo"), (8, "bovino", "Bovino"), (10, "suino", "Suíno"),
+                 (11, "batata", "Batata"), (12, "lacteos", "Lácteos"), (14, "vegetais", "Vegetais"),
+                 (15, "paes", "Pães / Massas")]
+
+
+def baixar(mes, desafio=""):
+    import portal
+    s = portal.sessao_app("pilares_por_equipes")
+    extra = f"&mes={mes}" + (f"&desafio={desafio}" if desafio else "")
+    r = s.get(f"{portal.BASE}/pilares/api/manager-dashboard?v={int(time.time() * 1000)}{extra}", timeout=180,
+              headers={"Accept": "application/json", "X-Filial": "1", "X-Gerente": "2"})
+    r.raise_for_status()
+    return r.json()
+
+
+def nome_curto(nome):
+    return " ".join(str(nome).split(" - ")[0].split())
+
+
+def estrategico(s, cod):
+    return next((e for e in s.get("strategic") or [] if int(e.get("codepto") or 0) == cod), {}) or {}
+
+
+def montar(d, quinzenas):
+    sup_de = {}
+    margem_sup = {}
+    for sp in d["supervisors"]:
+        chave = str(sp["nome"]).split()[0].upper()
+        sm = sp.get("summary") or {}
+        margem_sup[chave] = (sm.get("profit") / sm["marginBase"] * 100) if sm.get("marginBase") else None
+        for x in sp["sellers"]:
+            sup_de[str(x["rca"])] = chave
+
+    def janela(rca, n):
+        if n >= len(quinzenas):
+            return None
+        return next((x for x in quinzenas[n]["sellers"] if str(x["rca"]) == rca), None)
+
+    rcas, deptos = [], []
+    for s in d["sellers"]:
+        rca = str(s["rca"])
+        if rca not in sup_de or not s.get("finMeta"):
+            continue  # sem meta de financeiro (ex.: 823 Vicctor Emanuel, prospector) não entra no fechamento
+        p = {k: {"meta": s.get(k + "Meta") or 0, "real": s.get(k + "Real") or 0, "pct": s.get(k + "Pct") or 0}
+             for k in ("pos", "margin", "mix", "fin")}
+        tend_pct = s.get("trendPct") if s.get("trendPct") is not None else p["fin"]["pct"]
+        atingidos = sum(1 for v in (p["pos"]["pct"], p["margin"]["pct"], p["mix"]["pct"], tend_pct) if (v or 0) >= 1)
+        ind, ter = estrategico(s, 3), estrategico(s, 6)
+        ind_part, ind_marg = ind.get("share") or 0, (ind.get("margin") or 0) / 100
+        ter_part, ter_marg = ter.get("share") or 0, (ter.get("margin") or 0) / 100
+        pos_real = s.get("posReal") or 0
+        recompra = (s.get("oneOrder") or 0) / pos_real if pos_real else 0
+
+        def desafio(n):
+            v = janela(rca, n)
+            if not v:
+                return {"resultado": 0, "premio": 0}
+            meta = v.get("posMeta") or 0
+            real = v.get("posReal") if v.get("posRealJanela") is None else v.get("posRealJanela")
+            bateu = meta > 0 and not v.get("desafioPerdidoEm") and (real or 0) >= meta
+            return {"resultado": real or 0, "premio": 150 if bateu else 0}
+
+        rcas.append({
+            "codigo": rca, "nome": nome_curto(s["name"]), "rota": "", "supervisor": sup_de[rca],
+            "pilares": {"positivacao": p["pos"], "margem": p["margin"], "mix": p["mix"], "financeiro": p["fin"]},
+            "pilares_atingidos": atingidos,
+            "tendencia": {"pct": tend_pct, "projetado": s.get("trend") or p["fin"]["real"], "meta": p["fin"]["meta"], "meta_dia": 0},
+            "peso": {"meta": s.get("weightMeta") or 0, "real": s.get("weightReal") or 0, "meta_dia": 0,
+                     "tendencia": (s.get("weightReal") or 0) - (s.get("weightMeta") or 0),
+                     "preco_medio": s.get("avgPrice") or 0, "pct": s.get("weightPct") or 0},
+            "industrializado": {"meta": p["fin"]["meta"] * 0.25, "real": ind.get("real") or 0,
+                                "participacao_pct": ind_part, "margem_pct": ind_marg,
+                                "premio": (ind.get("real") or 0) * 0.01 if ind_part > 0.2499 and ind_marg > 0.1799 else 0},
+            "thermo": {"meta": p["fin"]["meta"] * 0.03, "real": ter.get("real") or 0,
+                       "participacao_pct": ter_part, "margem_pct": ter_marg,
+                       "premio": (ter.get("real") or 0) * 0.02 if ter_part > 0.03 and ter_marg > 0.15 else 0},
+            "recompra_pct": recompra, "recompra_contagem": s.get("oneOrder") or 0,
+            "recompra_premio": 150 if pos_real and recompra < 0.2001 else 0,
+            "media_pedidos": 0,
+            "sku": {"meta": s.get("skuMeta") or 0, "real": s.get("skuReal") or 0},
+            "positivacao_dia15": desafio(0), "positivacao_dia30": desafio(1),
+            "margem_supervisor": margem_sup.get(sup_de[rca]),
+        })
+        cats = {}
+        for cod, chave, rotulo in DEPARTAMENTOS:
+            e = estrategico(s, cod)
+            meta, real = e.get("meta") or 0, e.get("real") or 0
+            cats[chave] = {"label": rotulo, "meta": meta, "real": real, "bateu": bool(meta) and real >= meta}
+        atingidas = sum(1 for c in cats.values() if c["bateu"])
+        com_meta = sum(1 for c in cats.values() if c["meta"])
+        deptos.append({"codigo": rca, "nome": nome_curto(s["name"]), "rota": "", "supervisor": sup_de[rca],
+                       "categorias": cats, "categorias_atingidas": atingidas, "total_categorias": com_meta,
+                       "bateu": bool(com_meta) and atingidas == com_meta})
+
+    sm = d["summary"]
+    totais = {
+        "margem": {"meta": (sm.get("marginMeta") or 0) / 100,
+                   "real": (sm.get("profit") / sm["marginBase"]) if sm.get("marginBase") else None},
+        "mix": {"meta": (sm.get("mixMeta") or 0) / 100, "real": (sm.get("mixReal") or 0) / 100},
+        "meta_clientes": sm.get("posMeta"), "realizado_clientes": sm.get("posReal"),
+        "nao_comprou": (sm.get("posMeta") or 0) - (sm.get("posReal") or 0),
+        "recompra_pct": (sm.get("oneOrder") or 0) / sm["posReal"] if sm.get("posReal") else 0,
+        "peso": {"meta": sm.get("weightMeta"), "real": sm.get("weightReal"), "tendencia": sm.get("weightPct"), "pct": sm.get("weightPct")},
+        "preco_medio": {"meta": (sm.get("finMeta") / sm["weightMeta"]) if sm.get("weightMeta") else None,
+                        "real": sm.get("avgPrice"),
+                        "pct": (sm.get("avgPrice") / (sm["finMeta"] / sm["weightMeta"])) if sm.get("weightMeta") and sm.get("finMeta") else None},
+        "financeiro": {"meta": sm.get("finMeta"), "real": sm.get("finReal"), "pct": sm.get("finPct")},
+    }
+    return rcas, deptos, totais
+
+
+def main():
+    mes = sys.argv[1] if len(sys.argv) > 1 else "2026-11"
+    titulo = sys.argv[2] if len(sys.argv) > 2 else f"{MESES_PT[int(mes[5:7]) - 1]} {mes[:4]}"
+    data_reuniao = sys.argv[3] if len(sys.argv) > 3 else ""
+    pasta = os.path.join(AQUI, "fonte_portal", mes)
+    os.makedirs(pasta, exist_ok=True)
+
+    d = baixar(mes)
+    quinzenas = [baixar(mes, q["inicio"]) for q in (d.get("desafios") or [])[:2]]
+    json.dump({"mes": d, "quinzenas": quinzenas}, open(os.path.join(pasta, "portal.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    rcas, deptos, totais = montar(d, quinzenas)
+    for nome, obj in (("pilares.json", rcas), ("departamentos.json", deptos), ("totais.json", totais)):
+        json.dump(obj, open(os.path.join(pasta, nome), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"portal {d.get('dataInicial')} a {d.get('dataFinal')} (gerado {d.get('generatedAt')}): {len(rcas)} vendedores")
+
+    cfg_caminho = os.path.join(AQUI, "config_mes.json")
+    cfg = json.load(open(cfg_caminho, encoding="utf-8"))
+    cfg["mes"] = titulo
+    if data_reuniao:
+        cfg["data_reuniao"] = data_reuniao
+    json.dump(cfg, open(cfg_caminho, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+    import extrair_dados as ex
+    ex.CAMINHO_PILARES = os.path.join(pasta, "pilares.json")
+    ex.CAMINHO_TOTAIS_GERENTE = os.path.join(pasta, "totais.json")
+    ex.CAMINHO_DEPARTAMENTOS = os.path.join(pasta, "departamentos.json")
+    nome_mes = MESES_PT[int(mes[5:7]) - 1]
+    ex._mes_vigente = lambda: nome_mes  # no dia 1º o extrator gravaria no mês do calendário
+    ex.main()
+
+    saida = json.load(open(ex.CAMINHO_SAIDA, encoding="utf-8"))
+    saida["departamentos_fonte"] = "portal"
+    saida["departamentos_categorias"] = [[chave, rotulo] for _, chave, rotulo in DEPARTAMENTOS]
+    saida["data_reuniao"] = cfg.get("data_reuniao", "")
+    saida["fonte"] = f"Portal T&T · Pilares por Equipes · {d.get('dataInicial')} a {d.get('dataFinal')}"
+    json.dump(saida, open(ex.CAMINHO_SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print("dados.json do Painel de Resultados pronto com", titulo)
+
+
+if __name__ == "__main__":
+    main()
