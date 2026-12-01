@@ -111,46 +111,46 @@
   ],
   "departamentos_por_supervisor": [
     {
-      "supervisor": "IDEGLAN",
-      "categorias_media": 4.714285714285714,
-      "total_categorias": 9,
+      "supervisor": "FLAVIANE",
+      "categorias_media": 4.142857142857143,
+      "total_categorias": 10,
       "bateram": 0,
       "rcas": 7
     },
     {
       "supervisor": "RICHARD",
-      "categorias_media": 4.428571428571429,
-      "total_categorias": 9,
+      "categorias_media": 4.142857142857143,
+      "total_categorias": 10,
       "bateram": 0,
       "rcas": 7
     },
     {
-      "supervisor": "RODRIGO",
-      "categorias_media": 3.3333333333333335,
-      "total_categorias": 9,
+      "supervisor": "IDEGLAN",
+      "categorias_media": 4.0,
+      "total_categorias": 10,
       "bateram": 0,
-      "rcas": 6
+      "rcas": 7
     },
     {
       "supervisor": "LEANDRO",
-      "categorias_media": 2.2857142857142856,
-      "total_categorias": 9,
-      "bateram": 0,
-      "rcas": 7
-    },
-    {
-      "supervisor": "FLAVIANE",
-      "categorias_media": 1.8571428571428572,
-      "total_categorias": 9,
+      "categorias_media": 3.857142857142857,
+      "total_categorias": 10,
       "bateram": 0,
       "rcas": 7
     },
     {
       "supervisor": "LUCAS",
-      "categorias_media": 1.2857142857142858,
-      "total_categorias": 9,
+      "categorias_media": 3.142857142857143,
+      "total_categorias": 10,
       "bateram": 0,
       "rcas": 7
+    },
+    {
+      "supervisor": "RODRIGO",
+      "categorias_media": 3.0,
+      "total_categorias": 10,
+      "bateram": 0,
+      "rcas": 6
     }
   ],
   "rcas_pilares": [
@@ -3191,979 +3191,77 @@
   ],
   "rcas_departamentos": [
     {
-      "codigo": "471",
-      "nome": "ANTONIO EDVALDO",
-      "rota": "",
-      "supervisor": "FLAVIANE",
+      "codigo": "15",
+      "nome": "WESLEY",
+      "rota": "GYN RT",
+      "supervisor": "LEANDRO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 63125,
-          "real": 30224.288434,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 10100,
-          "real": 4497.3964032,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7575,
-          "real": 8001.44,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 4,
+          "real": 6,
           "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 4418.75,
-          "real": 358.98,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2525,
-          "real": 10738.0257,
+          "meta": 2,
+          "real": 7,
           "bateu": true
         },
         "batata": {
           "label": "Batata",
-          "meta": 3787.5,
-          "real": 1330.93,
+          "meta": 12,
+          "real": 15,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 3,
+          "real": 17,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 22,
+          "real": 23,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 13,
+          "real": 11,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 21,
+          "real": 30,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 5050,
-          "real": 5006.26,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1262.5,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4545.000000000001,
-          "real": 511.71,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "377",
-      "nome": "CELISMAR",
-      "rota": "",
-      "supervisor": "FLAVIANE",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 53250,
-          "real": 61612.63,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8520,
-          "real": 4036.22,
+          "meta": 23,
+          "real": 18,
           "bateu": false
         },
         "thermo": {
           "label": "Thermo",
-          "meta": 6390,
-          "real": 8818.164,
+          "meta": 41,
+          "real": 45,
           "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3727.5000000000005,
-          "real": 5809.65,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2130,
-          "real": 1746.38,
-          "bateu": false
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3195,
-          "real": 2041.06,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4260,
-          "real": 4029.67,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1065,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3834.0000000000005,
-          "real": 4723.99,
-          "bateu": true
-        }
-      },
-      "categorias_atingidas": 4,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "12",
-      "nome": "FABIANO",
-      "rota": "",
-      "supervisor": "FLAVIANE",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 66750,
-          "real": 73440.33,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 10680,
-          "real": 3777.6,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 8010,
-          "real": 11218.86,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 4672.5,
-          "real": 1947.61,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2670,
-          "real": 0,
-          "bateu": false
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 4005,
-          "real": 1302.79,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 5340,
-          "real": 4347.94,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1335,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4806.000000000001,
-          "real": 3928.05,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "383",
-      "nome": "GABRIEL LOURENÇO",
-      "rota": "",
-      "supervisor": "FLAVIANE",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 112500,
-          "real": 113965.42,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 18000,
-          "real": 5529.55,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 13500,
-          "real": 11140.78,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 7875.000000000001,
-          "real": 2119.1,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 4500,
-          "real": 9788.99,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 6750,
-          "real": 3173.8,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 9000,
-          "real": 22679.65,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 2250,
-          "real": 182.25,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 8100.000000000001,
-          "real": 2002.44,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 3,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "797",
-      "nome": "GLEIBSON B.",
-      "rota": "",
-      "supervisor": "FLAVIANE",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 51250,
-          "real": 35075.005455000006,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8200,
-          "real": 2676.9549500000003,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6150,
-          "real": 2130.86,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3587.5000000000005,
-          "real": 3347.22,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2050,
-          "real": 910.47,
-          "bateu": false
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3075,
-          "real": 1118.94,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4100,
-          "real": 1850.13,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1025,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3690.0000000000005,
-          "real": 1124.61,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 0,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "810",
-      "nome": "LUCAS DA SILVA",
-      "rota": "",
-      "supervisor": "FLAVIANE",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 52500,
-          "real": 9473.48,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8400,
-          "real": 4741.64,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6300,
-          "real": 2482.95,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3675.0000000000005,
-          "real": 3543.92,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2100,
-          "real": 623.09,
-          "bateu": false
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3150,
-          "real": 1626.59,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4200,
-          "real": 3555.86,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1050,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3780.0000000000005,
-          "real": 296.29,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 0,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "657",
-      "nome": "YURI ENRIQUE",
-      "rota": "",
-      "supervisor": "FLAVIANE",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 65000,
-          "real": 51190.18,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 10400,
-          "real": 5560.39,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7800,
-          "real": 7367.5,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 4550,
-          "real": 0,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2600,
-          "real": 6674.12,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3900,
-          "real": 1759.03,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 5200,
-          "real": 10576.91,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1300,
-          "real": -0.0014180000000010295,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4680.000000000001,
-          "real": 2408.02,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "439",
-      "nome": "GUILHERME AUGUSTO",
-      "rota": "",
-      "supervisor": "IDEGLAN",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 83750,
-          "real": 99578.62000000001,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 13400,
-          "real": 14164.28,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 10050,
-          "real": 25945.67,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 5862.500000000001,
-          "real": 11666.95,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3350,
-          "real": 29662.6,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 5025,
-          "real": 5234.76,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 6700,
-          "real": 7504.65,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1675,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 6030.000000000001,
-          "real": 4576.47,
-          "bateu": false
         }
       },
       "categorias_atingidas": 7,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "622",
-      "nome": "HAMBER",
-      "rota": "",
-      "supervisor": "IDEGLAN",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 75000,
-          "real": 52673.29,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 12000,
-          "real": 6941.87624,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 9000,
-          "real": 9801.35,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 5250.000000000001,
-          "real": 7886.32,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3000,
-          "real": 7526.53,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 4500,
-          "real": 1755.9,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 6000,
-          "real": 7112.63,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1500,
-          "real": 252.045,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 5400.000000000001,
-          "real": 1964.8,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 4,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "164",
-      "nome": "JOAO VITOR",
-      "rota": "",
-      "supervisor": "IDEGLAN",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 121250,
-          "real": 151028.245268,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 19400,
-          "real": 13854.05,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 14550,
-          "real": 26873.47,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 8487.5,
-          "real": 6172.75,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 4850,
-          "real": 2850.4,
-          "bateu": false
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 7275,
-          "real": 12645.79,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 9700,
-          "real": 14388.08,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 2425,
-          "real": 94.46,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 8730.000000000002,
-          "real": 8192.92,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 4,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "722",
-      "nome": "LUIZ GUSTAVO",
-      "rota": "",
-      "supervisor": "IDEGLAN",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 52000,
-          "real": 55477.42,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8320,
-          "real": 8506.95,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6240,
-          "real": 8547.44,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3640.0000000000005,
-          "real": 5030.4,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2080,
-          "real": 9857.16,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3120,
-          "real": 2609.6800000000003,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4160,
-          "real": 5830.24,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1040,
-          "real": 74.25,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3744.0000000000005,
-          "real": 2074.48,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 6,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "738",
-      "nome": "MARCEL HENRIQUE",
-      "rota": "",
-      "supervisor": "IDEGLAN",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 76250,
-          "real": 89846.3,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 12200,
-          "real": 9739.64,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 9150,
-          "real": 15898.68,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 5337.500000000001,
-          "real": 7262.03,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3050,
-          "real": 16216.27,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 4575,
-          "real": 6848.58,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 6100,
-          "real": 20576.454,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1525,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 5490.000000000001,
-          "real": 5011.5199999999995,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 6,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "428",
-      "nome": "TAUA F.",
-      "rota": "",
-      "supervisor": "IDEGLAN",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 77500,
-          "real": 67408.07999999999,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 12400,
-          "real": 4135.01,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 9300,
-          "real": 8315.95,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 5425.000000000001,
-          "real": 6119.96,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3100,
-          "real": 28223.67,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 4650,
-          "real": 2291.5,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 6200,
-          "real": 3678.48,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1550,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 5580.000000000001,
-          "real": 4845.54,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "45",
-      "nome": "TIAGO",
-      "rota": "",
-      "supervisor": "IDEGLAN",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 96250,
-          "real": 86913.87999999999,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 15400,
-          "real": 10387.35,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 11550,
-          "real": 11217.38,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 6737.500000000001,
-          "real": 10875.47,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3850,
-          "real": 7900.93,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 5775,
-          "real": 1924.48,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 7700,
-          "real": 10041.94,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1925,
-          "real": 348.7,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 6930.000000000001,
-          "real": 8297.1,
-          "bateu": true
-        }
-      },
-      "categorias_atingidas": 4,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "650",
-      "nome": "ANDRE WILKER",
-      "rota": "",
-      "supervisor": "LEANDRO",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 63000,
-          "real": 48876.09,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 10080,
-          "real": 11092.19,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7560,
-          "real": 6408.41,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 4410,
-          "real": 556.19,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2520,
-          "real": 5781.97,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3780,
-          "real": 3351.13,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 5040,
-          "real": 4368.65,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1260,
-          "real": 805.48,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4536.000000000001,
-          "real": 3239.83,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 18,
+      "posit_atual": 16.608695652173914
     },
     {
       "codigo": "85",
@@ -4171,194 +3269,145 @@
       "rota": "",
       "supervisor": "LEANDRO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 94000,
-          "real": 104835.93,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 15040,
-          "real": 6227.09,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 11280,
-          "real": 19038.3,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 10,
+          "real": 12,
           "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 6580.000000000001,
-          "real": 3692.12,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3760,
-          "real": 8240.62,
+          "meta": 3,
+          "real": 6,
           "bateu": true
         },
         "batata": {
           "label": "Batata",
-          "meta": 5640,
-          "real": 4204.44,
+          "meta": 15,
+          "real": 12,
           "bateu": false
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 7520,
-          "real": 8539.41,
+        "suino": {
+          "label": "Suíno",
+          "meta": 7,
+          "real": 9,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 35,
+          "real": 31,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 15,
+          "real": 10,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20,
+          "real": 29,
           "bateu": true
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1880,
+          "meta": 10.0,
           "real": 0,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 6768.000000000001,
-          "real": 2476.25,
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 25,
+          "real": 24,
           "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 50,
+          "real": 52,
+          "bateu": true
         }
       },
-      "categorias_atingidas": 4,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 14,
+      "posit_atual": 18.043478260869566
     },
     {
       "codigo": "81",
       "nome": "LOIOLA",
-      "rota": "",
+      "rota": "GYN RT",
       "supervisor": "LEANDRO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 84750,
-          "real": 104955.9052488,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 13560,
-          "real": 998.5393650000001,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 3,
+          "real": 2,
           "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 10170,
-          "real": 13479.75,
-          "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 5932.500000000001,
-          "real": 1277.73,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3390,
-          "real": 6127.1,
+          "meta": 4,
+          "real": 4,
           "bateu": true
         },
         "batata": {
           "label": "Batata",
-          "meta": 5085,
-          "real": 2890.6,
+          "meta": 7,
+          "real": 5,
           "bateu": false
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 6780,
-          "real": 19389.59657,
+        "suino": {
+          "label": "Suíno",
+          "meta": 6,
+          "real": 6,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 13,
+          "real": 12,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 6,
+          "real": 4,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 22,
+          "real": 24,
           "bateu": true
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1695,
+          "meta": 10.0,
           "real": 0,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 6102.000000000001,
-          "real": 506.31,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 4,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "192",
-      "nome": "LUCAS LEAL",
-      "rota": "",
-      "supervisor": "LEANDRO",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 61250,
-          "real": 57166.62,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 9800,
-          "real": 1419.45,
-          "bateu": false
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 15,
+          "real": 16,
+          "bateu": true
         },
         "thermo": {
           "label": "Thermo",
-          "meta": 7350,
-          "real": 7160.32,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 4287.5,
-          "real": 3370.76,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2450,
-          "real": 5929.57,
+          "meta": 30,
+          "real": 35,
           "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3675,
-          "real": 1928.9,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4900,
-          "real": 3543.08,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1225,
-          "real": 319.47,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4410.000000000001,
-          "real": 4280.4,
-          "bateu": false
         }
       },
-      "categorias_atingidas": 1,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 13,
+      "posit_atual": 15.608695652173912
     },
     {
       "codigo": "83",
@@ -4366,64 +3415,145 @@
       "rota": "",
       "supervisor": "LEANDRO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 95750,
-          "real": 51731.2653712,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 15320,
-          "real": 8765.74,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 11490,
-          "real": 7074.99,
-          "bateu": false
+        "bacon": {
+          "label": "Bacon",
+          "meta": 3,
+          "real": 4,
+          "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 6702.500000000001,
-          "real": 5921.36,
+          "meta": 5,
+          "real": 7,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 13,
+          "real": 10,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 3830,
-          "real": 2295.27,
+          "meta": 8,
+          "real": 6,
           "bateu": false
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 5745,
-          "real": 2352.32,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 32,
+          "real": 26,
           "bateu": false
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 7660,
-          "real": 5558.74,
+        "paes": {
+          "label": "Pães",
+          "meta": 6,
+          "real": 4,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 39,
+          "real": 33,
           "bateu": false
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1915,
-          "real": 88.28,
+          "meta": 10.0,
+          "real": 1,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 6894.000000000001,
-          "real": 647.21,
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 25,
+          "real": 20,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 44,
+          "real": 41,
           "bateu": false
         }
       },
-      "categorias_atingidas": 0,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 2,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 12,
+      "posit_atual": 12.782608695652174
+    },
+    {
+      "codigo": "192",
+      "nome": "LUCAS LEAL",
+      "rota": "G",
+      "supervisor": "LEANDRO",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 4,
+          "real": 2,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 4,
+          "real": 4,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 8,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 4,
+          "real": 9,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 25,
+          "real": 15,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 10,
+          "real": 15,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 25,
+          "real": 23,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 3,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 13,
+          "real": 8,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 25,
+          "real": 30,
+          "bateu": true
+        }
+      },
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 14,
+      "posit_atual": 12.173913043478262
     },
     {
       "codigo": "649",
@@ -4431,389 +3561,1240 @@
       "rota": "",
       "supervisor": "LEANDRO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 59250,
-          "real": 52548.08,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 9480,
-          "real": 1922.98,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7110,
-          "real": 11574.87,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 4147.5,
-          "real": 342,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2370,
-          "real": 4970.8,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3555,
-          "real": 636.48,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4740,
-          "real": 6825.05,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1185,
-          "real": 87.95,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4266.000000000001,
-          "real": 1502.6039999999998,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 3,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "15",
-      "nome": "WESLEY",
-      "rota": "",
-      "supervisor": "LEANDRO",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 83750,
-          "real": 111709.943975,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 13400,
-          "real": 4021.6,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 10050,
-          "real": 7111.47,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 6,
+          "real": 1,
           "bateu": false
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 5862.500000000001,
-          "real": 5113.29,
+          "meta": 3,
+          "real": 2,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 8,
+          "real": 2,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 3350,
-          "real": 9324.33,
+          "meta": 4,
+          "real": 8,
           "bateu": true
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 5025,
-          "real": 4980.97,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 18,
+          "real": 16,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 10,
+          "real": 6,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20,
+          "real": 23,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 1,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 6700,
-          "real": 5034.48,
+          "meta": 15,
+          "real": 14,
           "bateu": false
         },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1675,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 6030.000000000001,
-          "real": 2113.68,
+        "thermo": {
+          "label": "Thermo",
+          "meta": 35,
+          "real": 29,
           "bateu": false
         }
       },
       "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 13,
+      "posit_atual": 10.695652173913043
     },
     {
-      "codigo": "644",
-      "nome": "ALBERTO SANTOS",
+      "codigo": "650",
+      "nome": "ANDRE WILKER",
       "rota": "",
-      "supervisor": "LUCAS",
+      "supervisor": "LEANDRO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 83750,
-          "real": 54105,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 13400,
-          "real": 17748.59,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 10050,
-          "real": 9243.15,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 10,
+          "real": 7,
           "bateu": false
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 5862.500000000001,
-          "real": 348.2,
+          "meta": 10,
+          "real": 1,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 20,
+          "real": 12,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 3350,
+          "meta": 10,
+          "real": 10,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 25,
+          "real": 18,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 15,
+          "real": 11,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20,
+          "real": 32,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 3,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 20,
+          "real": 19,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 50,
+          "real": 32,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 2,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 11,
+      "posit_atual": 9.565217391304348
+    },
+    {
+      "codigo": "12",
+      "nome": "FABIANO",
+      "rota": "GYN R",
+      "supervisor": "FLAVIANE",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 4,
+          "real": 3,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 4,
+          "real": 5,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 5,
+          "real": 2,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 3,
+          "real": 0,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 12,
+          "real": 9,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 12,
+          "real": 13,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 17,
+          "real": 23,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 19,
+          "real": 19,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 32,
+          "real": 33,
+          "bateu": true
+        }
+      },
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 12,
+      "posit_atual": 11.130434782608695
+    },
+    {
+      "codigo": "471",
+      "nome": "ANTONIO EDVALD",
+      "rota": "",
+      "supervisor": "FLAVIANE",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 6,
+          "real": 9,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 3,
+          "real": 1,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 5,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 5,
+          "real": 11,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 14,
+          "real": 16,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 10,
+          "real": 4,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 16,
+          "real": 19,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 14,
+          "real": 12,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 24,
+          "real": 23,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 14,
+      "posit_atual": 12.26086956521739
+    },
+    {
+      "codigo": "383",
+      "nome": "GABRIEL LOUREN",
+      "rota": "",
+      "supervisor": "FLAVIANE",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 4,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 8,
+          "real": 4,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 13,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 10,
+          "real": 15,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 15,
+          "real": 15,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 10,
+          "real": 6,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 25,
+          "real": 32,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 2,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 20,
+          "real": 18,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 40,
+          "real": 32,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 15,
+      "posit_atual": 15.782608695652174
+    },
+    {
+      "codigo": "377",
+      "nome": "CELISMAR",
+      "rota": "GYN",
+      "supervisor": "FLAVIANE",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 7,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 15,
+          "real": 12,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 8,
+          "real": 10,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 12,
+          "real": 6,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 20,
+          "real": 24,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 18,
+          "real": 16,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20,
+          "real": 27,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 23,
+          "real": 20,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 48,
+          "real": 45,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 14,
+      "posit_atual": 15.043478260869565
+    },
+    {
+      "codigo": "657",
+      "nome": "YURI ENRIQUE",
+      "rota": "",
+      "supervisor": "FLAVIANE",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 5,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 3,
           "real": 0,
           "bateu": false
         },
         "batata": {
           "label": "Batata",
-          "meta": 5025,
-          "real": 7620.74,
+          "meta": 5,
+          "real": 5,
           "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 3,
+          "real": 4,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 15,
+          "real": 17,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 10,
+          "real": 6,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 16,
+          "real": 14,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 1,
+          "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 6700,
-          "real": 6835.08,
+          "meta": 14,
+          "real": 16,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 18,
+          "real": 16,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 10,
+      "posit_atual": 9
+    },
+    {
+      "codigo": "797",
+      "nome": "GLEIBSON B.",
+      "rota": "",
+      "supervisor": "FLAVIANE",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 6,
+          "real": 3,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 3,
+          "real": 5,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 3,
+          "real": 5,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 2,
+          "real": 2,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 10,
+          "real": 12,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 3,
+          "real": 6,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 16,
+          "real": 17,
           "bateu": true
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1675,
+          "meta": 10.0,
           "real": 0,
           "bateu": false
         },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 10,
+          "real": 7,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 11,
+          "real": 14,
+          "bateu": true
+        }
+      },
+      "categorias_atingidas": 7,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 10,
+      "posit_atual": 8.826086956521738
+    },
+    {
+      "codigo": "738",
+      "nome": "MARCEL HENRIQU",
+      "rota": "",
+      "supervisor": "IDEGLAN",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 7,
+          "real": 11,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 8,
+          "real": 5,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 25,
+          "real": 15,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 12,
+          "real": 16,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 21,
+          "real": 16,
+          "bateu": false
+        },
         "paes": {
-          "label": "Pães / Massas",
-          "meta": 6030.000000000001,
-          "real": 2090.18,
+          "label": "Pães",
+          "meta": 15,
+          "real": 9,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 25,
+          "real": 32,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 30,
+          "real": 29,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 50,
+          "real": 37,
           "bateu": false
         }
       },
       "categorias_atingidas": 3,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 17,
+      "posit_atual": 16.043478260869566
+    },
+    {
+      "codigo": "164",
+      "nome": "JOAO VITOR",
+      "rota": "G",
+      "supervisor": "IDEGLAN",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 15,
+          "real": 12,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 10,
+          "real": 5,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 20,
+          "real": 18,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 10,
+          "real": 5,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 25,
+          "real": 23,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 20,
+          "real": 16,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20,
+          "real": 29,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 1,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 30,
+          "real": 23,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 50,
+          "real": 43,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 1,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 20,
+      "posit_atual": 21.869565217391305
+    },
+    {
+      "codigo": "45",
+      "nome": "TIAGO",
+      "rota": "GYN RT",
+      "supervisor": "IDEGLAN",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 7,
+          "real": 10,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 5,
+          "real": 5,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 9,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 5,
+          "real": 10,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 25,
+          "real": 20,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 26,
+          "real": 20,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20,
+          "real": 23,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 2,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 25,
+          "real": 13,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 20,
+          "real": 21,
+          "bateu": true
+        }
+      },
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 12,
+      "posit_atual": 12.391304347826088
+    },
+    {
+      "codigo": "428",
+      "nome": "TAUA F.",
+      "rota": "GYN",
+      "supervisor": "IDEGLAN",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 10,
+          "real": 4,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 7,
+          "real": 8,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 12,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 10,
+          "real": 14,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 20,
+          "real": 24,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 22,
+          "real": 15,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 15,
+          "real": 10,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 21,
+          "real": 15,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 31,
+          "real": 29,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 12,
+      "posit_atual": 10.695652173913043
+    },
+    {
+      "codigo": "439",
+      "nome": "GUILHERME AUGU",
+      "rota": "",
+      "supervisor": "IDEGLAN",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 3,
+          "real": 12,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 2,
+          "real": 6,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 16,
+          "real": 14,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 6,
+          "real": 24,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 15,
+          "real": 14,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 15,
+          "real": 14,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 11,
+          "real": 32,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 17,
+          "real": 17,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 28,
+          "real": 31,
+          "bateu": true
+        }
+      },
+      "categorias_atingidas": 6,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 16,
+      "posit_atual": 16.565217391304348
+    },
+    {
+      "codigo": "622",
+      "nome": "HAMBER",
+      "rota": "GYN R",
+      "supervisor": "IDEGLAN",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 9,
+          "real": 8,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 7,
+          "real": 8,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 12,
+          "real": 8,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 8,
+          "real": 6,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 20,
+          "real": 19,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 10,
+          "real": 7,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 18,
+          "real": 15,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 3,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 14,
+          "real": 11,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 19,
+          "real": 18,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 1,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 13,
+      "posit_atual": 13.26086956521739
+    },
+    {
+      "codigo": "722",
+      "nome": "LUIZ GUSTAVO",
+      "rota": "",
+      "supervisor": "IDEGLAN",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 8,
+          "real": 10,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 9,
+          "real": 9,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 7,
+          "real": 11,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 8,
+          "real": 9,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 11,
+          "real": 18,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 12,
+          "real": 10,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 19,
+          "real": 34,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 1,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 18,
+          "real": 24,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 27,
+          "real": 35,
+          "bateu": true
+        }
+      },
+      "categorias_atingidas": 8,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 11,
+      "posit_atual": 13.26086956521739
     },
     {
       "codigo": "16",
       "nome": "BERALDO",
-      "rota": "",
+      "rota": "GYN R",
       "supervisor": "LUCAS",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 68625,
-          "real": 74129.86,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 10980,
-          "real": 2841.73,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 8235,
-          "real": 2733.144842496,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 4,
           "bateu": false
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 4803.750000000001,
+          "meta": 2,
           "real": 0,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2745,
-          "real": 478.26,
           "bateu": false
         },
         "batata": {
           "label": "Batata",
-          "meta": 4117.5,
-          "real": 916.21,
+          "meta": 10,
+          "real": 5,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 3,
+          "real": 2,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 17,
+          "real": 18,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 7,
+          "real": 4,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 12,
+          "real": 22,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 5490,
-          "real": 2741.21,
-          "bateu": false
+          "meta": 9,
+          "real": 9,
+          "bateu": true
         },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1372.5,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4941.000000000001,
-          "real": 680.93,
-          "bateu": false
+        "thermo": {
+          "label": "Thermo",
+          "meta": 19,
+          "real": 19,
+          "bateu": true
         }
       },
-      "categorias_atingidas": 1,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 12,
+      "posit_atual": 12.478260869565217
     },
     {
-      "codigo": "698",
-      "nome": "FERNANDO O.",
-      "rota": "",
+      "codigo": "398",
+      "nome": "UCLEIBSON",
+      "rota": "GY",
       "supervisor": "LUCAS",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 55250,
-          "real": 19963.3,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 2,
+          "real": 0,
           "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8840,
-          "real": 2975.53,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6630,
-          "real": 7790.4,
-          "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 3867.5000000000005,
-          "real": 693.45,
+          "meta": 2,
+          "real": 1,
           "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2210,
-          "real": 9076.48,
-          "bateu": true
         },
         "batata": {
           "label": "Batata",
-          "meta": 3315,
-          "real": 2024.57,
+          "meta": 3,
+          "real": 4,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 5,
+          "real": 3,
           "bateu": false
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4420,
-          "real": 2073.78,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 4,
+          "real": 3,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 5,
+          "real": 4,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 0,
+          "real": 7,
           "bateu": false
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1105,
-          "real": 385.13,
+          "meta": 10.0,
+          "real": 0,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3978.0000000000005,
-          "real": 3171.73,
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 5,
+          "real": 6,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 10,
+          "real": 9,
           "bateu": false
         }
       },
       "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "467",
-      "nome": "IGOR SA",
-      "rota": "",
-      "supervisor": "LUCAS",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 68250,
-          "real": 33648.7,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 10920,
-          "real": 5951.74,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 8190,
-          "real": 3955.008634368,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 4777.5,
-          "real": 7439.9,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2730,
-          "real": 2021.71,
-          "bateu": false
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 4095,
-          "real": 1198.42,
-          "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 5460,
-          "real": 4698.66,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1365,
-          "real": 601.5,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4914.000000000001,
-          "real": 765.78,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 1,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 10,
+      "posit_atual": 10.391304347826088
     },
     {
       "codigo": "723",
@@ -4821,64 +4802,72 @@
       "rota": "",
       "supervisor": "LUCAS",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 56750,
-          "real": 47186.659002,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 9080,
-          "real": 2549.13,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6810,
-          "real": 5209.348352864,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 2,
+          "real": 1,
           "bateu": false
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 3972.5000000000005,
-          "real": 353.59,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2270,
-          "real": 247.64,
+          "meta": 3,
+          "real": 2,
           "bateu": false
         },
         "batata": {
           "label": "Batata",
-          "meta": 3405,
-          "real": 1995.98,
+          "meta": 4,
+          "real": 8,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 1,
+          "real": 1,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 10,
+          "real": 8,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 7,
+          "real": 8,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 13,
+          "real": 16,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 4540,
-          "real": 3125.59,
-          "bateu": false
+          "meta": 6,
+          "real": 8,
+          "bateu": true
         },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1135,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4086.0000000000005,
-          "real": 1654.5223572,
+        "thermo": {
+          "label": "Thermo",
+          "meta": 25,
+          "real": 20,
           "bateu": false
         }
       },
-      "categorias_atingidas": 0,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 7,
+      "posit_atual": 10.217391304347826
     },
     {
       "codigo": "729",
@@ -4886,194 +4875,364 @@
       "rota": "",
       "supervisor": "LUCAS",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 61500,
-          "real": 23084.46,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 2,
+          "real": 1,
           "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 9840,
-          "real": 3002.59,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7380,
-          "real": 8492.95,
-          "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 4305,
-          "real": 348.24,
+          "meta": 4,
+          "real": 2,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 8,
+          "real": 5,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 2460,
-          "real": 5135.75,
+          "meta": 5,
+          "real": 6,
           "bateu": true
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 3690,
-          "real": 1531.09,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 10,
+          "real": 10,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 10,
+          "real": 8,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 7,
+          "real": 9,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 1,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 4920,
-          "real": 1392.09,
+          "meta": 10,
+          "real": 5,
           "bateu": false
         },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1230,
-          "real": 91.98,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4428.000000000001,
-          "real": 2831.28,
+        "thermo": {
+          "label": "Thermo",
+          "meta": 15,
+          "real": 9,
           "bateu": false
         }
       },
-      "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 3,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 13,
+      "posit_atual": 9.173913043478262
     },
     {
-      "codigo": "398",
-      "nome": "UCLEIBSON",
-      "rota": "",
+      "codigo": "467",
+      "nome": "IGOR SA",
+      "rota": "GYN",
       "supervisor": "LUCAS",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 66500,
-          "real": 14180.130000000001,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 10640,
-          "real": 1853.6399999999999,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7980,
-          "real": 2220.28,
-          "bateu": false
+        "bacon": {
+          "label": "Bacon",
+          "meta": 9,
+          "real": 10,
+          "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 4655,
-          "real": 174.1,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2660,
-          "real": 2355.58,
+          "meta": 5,
+          "real": 3,
           "bateu": false
         },
         "batata": {
           "label": "Batata",
-          "meta": 3990,
-          "real": 2548.74,
+          "meta": 5,
+          "real": 6,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 3,
+          "real": 4,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 9,
+          "real": 7,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 3,
+          "real": 2,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 5,
+          "real": 5,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 2,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 5320,
-          "real": 1331.04,
+          "meta": 12,
+          "real": 9,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 30,
+          "real": 12,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 10,
+      "posit_atual": 9.26086956521739
+    },
+    {
+      "codigo": "644",
+      "nome": "ALBERTO SANTOS",
+      "rota": "",
+      "supervisor": "LUCAS",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 6,
+          "real": 2,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 5,
+          "real": 2,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 8,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 1,
+          "real": 0,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 15,
+          "real": 13,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 5,
+          "real": 4,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20,
+          "real": 15,
           "bateu": false
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1330,
+          "meta": 10.0,
           "real": 0,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4788.000000000001,
-          "real": 399.22,
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 14,
+          "real": 10,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 30,
+          "real": 24,
           "bateu": false
         }
       },
       "categorias_atingidas": 0,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 15,
+      "posit_atual": 13
     },
     {
-      "codigo": "687",
-      "nome": "EDREY MARTINS",
+      "codigo": "698",
+      "nome": "FERNANDO OLIVE",
       "rota": "",
-      "supervisor": "RICHARD",
+      "supervisor": "LUCAS",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 55500,
-          "real": 27136.210000000003,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 2,
           "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8880,
-          "real": 9805.608366,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6660,
-          "real": 8091.46,
-          "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 3885.0000000000005,
-          "real": 5464.4,
+          "meta": 7,
+          "real": 2,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 12,
+          "real": 7,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 8,
+          "real": 10,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 8,
+          "real": 9,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 12,
+          "real": 15,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 8,
+          "real": 16,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 1,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 10,
+          "real": 8,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 25,
+          "real": 22,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 4,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 12,
+      "posit_atual": 12.826086956521738
+    },
+    {
+      "codigo": "42",
+      "nome": "PAULO RONAN",
+      "rota": "G",
+      "supervisor": "RICHARD",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 2,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 2,
+          "real": 0,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 15,
+          "real": 15,
           "bateu": true
         },
         "suino": {
           "label": "Suíno",
-          "meta": 2220,
-          "real": 13871.75,
-          "bateu": true
+          "meta": 10,
+          "real": 9,
+          "bateu": false
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 3330,
-          "real": 5458.32,
-          "bateu": true
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 14,
+          "real": 8,
+          "bateu": false
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4440,
-          "real": 3174.49,
+        "paes": {
+          "label": "Pães",
+          "meta": 3,
+          "real": 2,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 25,
+          "real": 15,
           "bateu": false
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1110,
-          "real": 405.5,
+          "meta": 10.0,
+          "real": 1,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3996.0000000000005,
-          "real": 961.86,
-          "bateu": false
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 3,
+          "real": 4,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 15,
+          "real": 16,
+          "bateu": true
         }
       },
-      "categorias_atingidas": 5,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 3,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 15,
+      "posit_atual": 15.608695652173912
     },
     {
       "codigo": "334",
@@ -5081,194 +5240,72 @@
       "rota": "",
       "supervisor": "RICHARD",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 54750,
-          "real": 11174.2,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 6,
+          "real": 4,
           "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8760,
-          "real": 4625.14,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6570,
-          "real": 19082.07,
-          "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 3832.5000000000005,
-          "real": 17784.18,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2190,
-          "real": 9564.71,
+          "meta": 6,
+          "real": 6,
           "bateu": true
         },
         "batata": {
           "label": "Batata",
-          "meta": 3285,
-          "real": 1348.64,
+          "meta": 7,
+          "real": 4,
           "bateu": false
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4380,
-          "real": 817.22,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1095,
-          "real": 439.91,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3942.0000000000005,
-          "real": 223.76,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 3,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "751",
-      "nome": "JULIO CESAR",
-      "rota": "",
-      "supervisor": "RICHARD",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 42500,
-          "real": 45941.33,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 6800,
-          "real": 3189.4,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 5100,
-          "real": 19279.95,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 2975.0000000000005,
-          "real": 3676.84,
-          "bateu": true
         },
         "suino": {
           "label": "Suíno",
-          "meta": 1700,
-          "real": 8207.28,
+          "meta": 8,
+          "real": 10,
           "bateu": true
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 2550,
-          "real": 9254.54,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 3400,
-          "real": 4481.44,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 850,
-          "real": 237.82,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 11,
+          "real": 6,
           "bateu": false
         },
         "paes": {
-          "label": "Pães / Massas",
-          "meta": 3060.0000000000005,
-          "real": 192.96,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 6,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "473",
-      "nome": "KAIKY DIAS",
-      "rota": "",
-      "supervisor": "RICHARD",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 52250,
-          "real": 24127.72,
+          "label": "Pães",
+          "meta": 1,
+          "real": 1,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 13,
+          "real": 11,
           "bateu": false
         },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8360,
-          "real": 8279.05,
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 2,
           "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 1,
+          "real": 1,
+          "bateu": true
         },
         "thermo": {
           "label": "Thermo",
-          "meta": 6270,
-          "real": 7226.48,
+          "meta": 13,
+          "real": 20,
           "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3657.5000000000005,
-          "real": 8709.78,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2090,
-          "real": 22291.99,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3135,
-          "real": 4190.02,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4180,
-          "real": 5522.85,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1045,
-          "real": 1354.58,
-          "bateu": true
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3762.0000000000005,
-          "real": 97.38,
-          "bateu": false
         }
       },
-      "categorias_atingidas": 6,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 10,
+      "posit_atual": 9.956521739130435
     },
     {
       "codigo": "806",
@@ -5276,129 +5313,218 @@
       "rota": "",
       "supervisor": "RICHARD",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 44250,
-          "real": 14793.699999999999,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 7080,
-          "real": 11461.94,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 5310,
-          "real": 2274.23,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 4,
+          "real": 2,
           "bateu": false
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 3097.5000000000005,
-          "real": 22763.3,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 1770,
-          "real": 9257.92,
+          "meta": 2,
+          "real": 5,
           "bateu": true
         },
         "batata": {
           "label": "Batata",
-          "meta": 2655,
-          "real": 826.54,
+          "meta": 7,
+          "real": 5,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 8,
+          "real": 10,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 6,
+          "real": 5,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 3,
+          "real": 2,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 15,
+          "real": 21,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 3540,
-          "real": 1579.83,
-          "bateu": false
+          "meta": 2,
+          "real": 4,
+          "bateu": true
         },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 885,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3186.0000000000005,
-          "real": 99.61,
-          "bateu": false
+        "thermo": {
+          "label": "Thermo",
+          "meta": 13,
+          "real": 13,
+          "bateu": true
         }
       },
-      "categorias_atingidas": 3,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 5,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 8,
+      "posit_atual": 8.782608695652174
     },
     {
-      "codigo": "42",
-      "nome": "PAULO RONAN",
-      "rota": "",
+      "codigo": "473",
+      "nome": "KAIKY DIAS",
+      "rota": "G",
       "supervisor": "RICHARD",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 77250,
-          "real": 33687.46,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 12360,
-          "real": 3757.1,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 9270,
-          "real": 6359.48,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 7,
+          "real": 3,
           "bateu": false
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 5407.500000000001,
-          "real": 0,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 3090,
-          "real": 8853.01,
+          "meta": 6,
+          "real": 8,
           "bateu": true
         },
         "batata": {
           "label": "Batata",
-          "meta": 4635,
-          "real": 5098.71,
+          "meta": 17,
+          "real": 14,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 13,
+          "real": 18,
           "bateu": true
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 6180,
-          "real": 1806.14,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 16,
+          "real": 11,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 7,
+          "real": 1,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 33,
+          "real": 23,
           "bateu": false
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1545,
-          "real": 255.75,
+          "meta": 10.0,
+          "real": 7,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 5562.000000000001,
-          "real": 1857.24,
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 15,
+          "real": 5,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 17,
+          "real": 15,
           "bateu": false
         }
       },
       "categorias_atingidas": 2,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 15,
+      "posit_atual": 13.347826086956522
+    },
+    {
+      "codigo": "751",
+      "nome": "JULIO CESAR",
+      "rota": "",
+      "supervisor": "RICHARD",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 1,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 5,
+          "real": 4,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 7,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 10,
+          "real": 8,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 15,
+          "real": 9,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 5,
+          "real": 2,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 25,
+          "real": 25,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 2,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 10,
+          "real": 7,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 25,
+          "real": 23,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 1,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 13,
+      "posit_atual": 13.391304347826088
     },
     {
       "codigo": "679",
@@ -5406,389 +5532,364 @@
       "rota": "",
       "supervisor": "RICHARD",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 55375,
-          "real": 30706.97,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8860,
-          "real": 9795.81,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 6645,
-          "real": 24824.04,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3876.2500000000005,
-          "real": 16617.33,
-          "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2215,
-          "real": 11224.17,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3322.5,
-          "real": 9795.2,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4430,
-          "real": 10883.66,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1107.5,
-          "real": 313.56,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3987.0000000000005,
-          "real": 2132.45,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 6,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "807",
-      "nome": "EDGARD",
-      "rota": "",
-      "supervisor": "RODRIGO",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 61250,
-          "real": 31412.1,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 9800,
-          "real": 5727.97,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7350,
-          "real": 6543,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 9,
+          "real": 5,
           "bateu": false
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 4287.5,
-          "real": 4857.38,
+          "meta": 12,
+          "real": 17,
           "bateu": true
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2450,
-          "real": 958.3580000000001,
-          "bateu": false
         },
         "batata": {
           "label": "Batata",
-          "meta": 3675,
-          "real": 6105.17,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4900,
-          "real": 5230.93,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1225,
-          "real": 92.25,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4410.000000000001,
-          "real": 2254.53,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 3,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "660",
-      "nome": "LUCAS",
-      "rota": "",
-      "supervisor": "RODRIGO",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 43625,
-          "real": 30182.22,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 6980,
-          "real": 2060.9,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 5235,
-          "real": 4360.79,
-          "bateu": false
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3053.7500000000005,
-          "real": 750.26,
+          "meta": 17,
+          "real": 11,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 1745,
-          "real": 1333.36,
+          "meta": 6,
+          "real": 22,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 21,
+          "real": 14,
           "bateu": false
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 2617.5,
-          "real": 1065.85,
+        "paes": {
+          "label": "Pães",
+          "meta": 6,
+          "real": 6,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 21,
+          "real": 23,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 2,
           "bateu": false
         },
         "lacteos": {
           "label": "Lácteos",
-          "meta": 3490,
-          "real": 2211.28,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 872.5,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3141.0000000000005,
-          "real": 0,
-          "bateu": false
-        }
-      },
-      "categorias_atingidas": 0,
-      "total_categorias": 9,
-      "bateu": false
-    },
-    {
-      "codigo": "357",
-      "nome": "LUCIANO",
-      "rota": "",
-      "supervisor": "RODRIGO",
-      "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 52500,
-          "real": 40481.51,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 8400,
-          "real": 16918.89,
+          "meta": 14,
+          "real": 19,
           "bateu": true
         },
         "thermo": {
           "label": "Thermo",
-          "meta": 6300,
-          "real": 15526.644,
-          "bateu": true
-        },
-        "bovino": {
-          "label": "Bovino",
-          "meta": 3675.0000000000005,
-          "real": 1806.8,
-          "bateu": false
-        },
-        "suino": {
-          "label": "Suíno",
-          "meta": 2100,
-          "real": 21072.37,
-          "bateu": true
-        },
-        "batata": {
-          "label": "Batata",
-          "meta": 3150,
-          "real": 4611.15,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4200,
-          "real": 10010.099999999999,
-          "bateu": true
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 1050,
-          "real": 0,
-          "bateu": false
-        },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 3780.0000000000005,
-          "real": 1750.61,
+          "meta": 24,
+          "real": 22,
           "bateu": false
         }
       },
       "categorias_atingidas": 5,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 15,
+      "posit_atual": 14.347826086956522
+    },
+    {
+      "codigo": "687",
+      "nome": "EDREY MARTINS",
+      "rota": "",
+      "supervisor": "RICHARD",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 8,
+          "real": 8,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 7,
+          "real": 7,
+          "bateu": true
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 11,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 15,
+          "real": 15,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 14,
+          "real": 14,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 4,
+          "real": 4,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 16,
+          "real": 14,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 3,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 6,
+          "real": 7,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 12,
+          "real": 14,
+          "bateu": true
+        }
+      },
+      "categorias_atingidas": 8,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 15,
+      "posit_atual": 14.434782608695652
     },
     {
       "codigo": "47",
       "nome": "MARCELO",
-      "rota": "",
+      "rota": "GYN R",
       "supervisor": "RODRIGO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 104000,
-          "real": 71215.46,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 16640,
-          "real": 14512.37,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 12480,
-          "real": 21336.98,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 7,
+          "real": 15,
           "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 7280.000000000001,
-          "real": 4598.33,
+          "meta": 12,
+          "real": 8,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 20,
+          "real": 16,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 4160,
-          "real": 17131.05,
+          "meta": 6,
+          "real": 19,
           "bateu": true
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 6240,
-          "real": 7467.92,
-          "bateu": true
-        },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 8320,
-          "real": 5466.21,
-          "bateu": false
-        },
-        "vegetais": {
-          "label": "Vegetais",
-          "meta": 2080,
-          "real": 0,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 22,
+          "real": 21,
           "bateu": false
         },
         "paes": {
-          "label": "Pães / Massas",
-          "meta": 7488.000000000001,
-          "real": 4461.31,
+          "label": "Pães",
+          "meta": 25,
+          "real": 18,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 15,
+          "real": 22,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 23,
+          "real": 16,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 55,
+          "real": 49,
           "bateu": false
         }
       },
       "categorias_atingidas": 3,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 16,
+      "posit_atual": 5.086956521739131
     },
     {
       "codigo": "347",
       "nome": "MATIAS",
-      "rota": "",
+      "rota": "GYN R",
       "supervisor": "RODRIGO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 85000,
-          "real": 60058.74,
-          "bateu": false
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 13600,
-          "real": 17938.808,
-          "bateu": true
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 10200,
-          "real": 30542.44,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 11,
           "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 5950.000000000001,
-          "real": 339.5,
+          "meta": 4,
+          "real": 2,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 9,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 3400,
-          "real": 22480.72,
+          "meta": 5,
+          "real": 23,
           "bateu": true
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 5100,
-          "real": 3453.91,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 15,
+          "real": 13,
           "bateu": false
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 6800,
-          "real": 8568.03,
+        "paes": {
+          "label": "Pães",
+          "meta": 15,
+          "real": 13,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 9,
+          "real": 9,
           "bateu": true
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1700,
+          "meta": 10.0,
           "real": 0,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 6120.000000000001,
-          "real": 2796.48,
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 21,
+          "real": 15,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 45,
+          "real": 35,
           "bateu": false
         }
       },
-      "categorias_atingidas": 4,
-      "total_categorias": 9,
-      "bateu": false
+      "categorias_atingidas": 3,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 13,
+      "posit_atual": 4.304347826086956
+    },
+    {
+      "codigo": "357",
+      "nome": "LUCIANO",
+      "rota": "GYN",
+      "supervisor": "RODRIGO",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 10,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 3,
+          "real": 2,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 20,
+          "real": 21,
+          "bateu": true
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 8,
+          "real": 20,
+          "bateu": true
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 11,
+          "real": 20,
+          "bateu": true
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 13,
+          "real": 7,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 15,
+          "real": 18,
+          "bateu": true
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 29,
+          "real": 29,
+          "bateu": true
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 55,
+          "real": 49,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 6,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 13,
+      "posit_atual": 4.826086956521739
     },
     {
       "codigo": "561",
@@ -5796,64 +5897,291 @@
       "rota": "",
       "supervisor": "RODRIGO",
       "categorias": {
-        "industrializado": {
-          "label": "Industr. Friato",
-          "meta": 58750,
-          "real": 68915.34,
-          "bateu": true
-        },
-        "ind_diversos": {
-          "label": "Industr. Diversos",
-          "meta": 9400,
-          "real": 2123.12,
-          "bateu": false
-        },
-        "thermo": {
-          "label": "Thermo",
-          "meta": 7050,
-          "real": 9259.39,
+        "bacon": {
+          "label": "Bacon",
+          "meta": 3,
+          "real": 4,
           "bateu": true
         },
         "bovino": {
           "label": "Bovino",
-          "meta": 4112.5,
-          "real": 1022.44,
+          "meta": 4,
+          "real": 3,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 12,
+          "real": 7,
           "bateu": false
         },
         "suino": {
           "label": "Suíno",
-          "meta": 2350,
-          "real": 16643.78,
+          "meta": 2,
+          "real": 5,
           "bateu": true
         },
-        "batata": {
-          "label": "Batata",
-          "meta": 3525,
-          "real": 1873.5,
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 21,
+          "real": 17,
           "bateu": false
         },
-        "lacteos": {
-          "label": "Lácteos",
-          "meta": 4700,
-          "real": 4894.9,
+        "paes": {
+          "label": "Pães",
+          "meta": 15,
+          "real": 15,
+          "bateu": true
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 13,
+          "real": 13,
           "bateu": true
         },
         "vegetais": {
           "label": "Vegetais",
-          "meta": 1175,
-          "real": 99,
+          "meta": 10.0,
+          "real": 1,
           "bateu": false
         },
-        "paes": {
-          "label": "Pães / Massas",
-          "meta": 4230.000000000001,
-          "real": 4634.38,
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 21,
+          "real": 18,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 22,
+          "real": 29,
           "bateu": true
         }
       },
       "categorias_atingidas": 5,
-      "total_categorias": 9,
-      "bateu": false
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 11,
+      "posit_atual": 4.173913043478261
+    },
+    {
+      "codigo": "660",
+      "nome": "LUCAS",
+      "rota": "GYN RT",
+      "supervisor": "RODRIGO",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 5,
+          "real": 2,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 5,
+          "real": 2,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 10,
+          "real": 5,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 4,
+          "real": 1,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 17,
+          "real": 12,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 8,
+          "real": 0,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 15,
+          "real": 10,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 18,
+          "real": 10,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 25,
+          "real": 17,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 0,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 10,
+      "posit_atual": 4.086956521739131
+    },
+    {
+      "codigo": "807",
+      "nome": "EDGARD MARLON",
+      "rota": "",
+      "supervisor": "RODRIGO",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 6,
+          "real": 7,
+          "bateu": true
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 10,
+          "real": 4,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 22,
+          "real": 10,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 7,
+          "real": 4,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 17,
+          "real": 14,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 13,
+          "real": 12,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 22,
+          "real": 16,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 1,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 25,
+          "real": 18,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 26,
+          "real": 20,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 1,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 16,
+      "posit_atual": 5.043478260869565
+    },
+    {
+      "codigo": "810",
+      "nome": "LUCAS DA SILVA",
+      "rota": "",
+      "supervisor": "FLAVIANE",
+      "categorias": {
+        "bacon": {
+          "label": "Bacon",
+          "meta": 15.0,
+          "real": 3.0,
+          "bateu": false
+        },
+        "bovino": {
+          "label": "Bovino",
+          "meta": 15.0,
+          "real": 4.0,
+          "bateu": false
+        },
+        "batata": {
+          "label": "Batata",
+          "meta": 15.0,
+          "real": 5.0,
+          "bateu": false
+        },
+        "suino": {
+          "label": "Suíno",
+          "meta": 15.0,
+          "real": 2.0,
+          "bateu": false
+        },
+        "calabresa": {
+          "label": "Calabresa",
+          "meta": 15.0,
+          "real": 8.0,
+          "bateu": false
+        },
+        "paes": {
+          "label": "Pães",
+          "meta": 15.0,
+          "real": 3.0,
+          "bateu": false
+        },
+        "frescais": {
+          "label": "Frescais",
+          "meta": 20.0,
+          "real": 8.0,
+          "bateu": false
+        },
+        "vegetais": {
+          "label": "Vegetais",
+          "meta": 10.0,
+          "real": 0,
+          "bateu": false
+        },
+        "lacteos": {
+          "label": "Lácteos",
+          "meta": 15.0,
+          "real": 9.0,
+          "bateu": false
+        },
+        "thermo": {
+          "label": "Thermo",
+          "meta": 40.0,
+          "real": 14.0,
+          "bateu": false
+        }
+      },
+      "categorias_atingidas": 0,
+      "total_categorias": 10,
+      "bateu": false,
+      "media_pedidos_atual": 15,
+      "posit_atual": 0
     }
   ],
   "evolucao_faturamento": [
@@ -6445,45 +6773,6 @@
       }
     ]
   },
-  "departamentos_fonte": "portal",
-  "departamentos_categorias": [
-    [
-      "industrializado",
-      "Industr. Friato"
-    ],
-    [
-      "ind_diversos",
-      "Industr. Diversos"
-    ],
-    [
-      "thermo",
-      "Thermo"
-    ],
-    [
-      "bovino",
-      "Bovino"
-    ],
-    [
-      "suino",
-      "Suíno"
-    ],
-    [
-      "batata",
-      "Batata"
-    ],
-    [
-      "lacteos",
-      "Lácteos"
-    ],
-    [
-      "vegetais",
-      "Vegetais"
-    ],
-    [
-      "paes",
-      "Pães / Massas"
-    ]
-  ],
   "data_reuniao": "",
   "fonte": "Portal T&T · Pilares por Equipes · 2026-11-01 a 2026-11-30"
 }

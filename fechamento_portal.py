@@ -190,6 +190,74 @@ def premios_da_soma(rcas, mes):
     return f"prêmios da SOMA (salva {datetime.datetime.fromtimestamp(os.path.getmtime(CAMINHO_SOMA)):%d/%m %H:%M}) em {usados} vendedores"
 
 
+PASTA_ACOMPANHA = r"C:\Users\edmar\Desktop\ACOMPANHA RESULTADO"
+RELATORIO_CATEGORIA = {"bacon": "1464-BACON.xls", "bovino": "1464-BOVINO.xls", "batata": "1464-BATATA.xls",
+                       "suino": "1464-SUINO.xls", "calabresa": "1464-SEÇÃO CALABRESA.xls", "paes": "1464- PAES.xls",
+                       "frescais": "1464-FRESCAIS.xls", "vegetais": "1464-VEGETAIS.xls", "lacteos": "1464-LACTIOS.xls",
+                       "thermo": "1464-THERMO PROCESSADOS.xls"}
+
+
+def departamentos_do_resultado(mes, rcas_fech):
+    """01/12/2026: com os 1464 de departamento do mês fechado exportados e a RESULTADO.xlsx salva depois do fim do
+    mês (dias D2 = D3), os slides de Departamentos voltam ao formato oficial (clientes por categoria x mínimo, com as
+    metas que cada vendedor mandou pelo Performance — igual ao fechamento de outubro). Só os RCAs do fechamento; quem
+    não está na RESULTADO (ex.: 810, que entrou no lugar do 796) é lido direto dos 1464 (coluna D), com o mínimo do
+    bloco do supervisor. Devolve None para ficar com os departamentos do portal."""
+    import copy
+    import datetime
+    import openpyxl
+    import xlrd
+    pasta_dep = os.path.join(os.path.dirname(AQUI), "painel_departamentos")
+    sys.path.insert(0, pasta_dep)
+    import extrair_dados as ed_dep  # noqa: E402  (o do painel_departamentos; o do resultados já foi importado? não: este roda antes)
+    caminho = ed_dep.CAMINHO_RESULTADO
+    ano, m = int(mes[:4]), int(mes[5:7])
+    fim = datetime.date(ano + (m == 12), m % 12 + 1, 1)
+    if datetime.date.fromtimestamp(os.path.getmtime(caminho)) < fim:
+        return None, "RESULTADO salva antes do fim do mês: departamentos do portal"
+    ws = openpyxl.load_workbook(caminho, read_only=True, data_only=True)["MES ATUAL"]
+    if ws["D2"].value != ws["D3"].value:
+        return None, f"RESULTADO com dias abertos ({ws['D3'].value} de {ws['D2'].value}): departamentos do portal"
+    velhos = [f for f in RELATORIO_CATEGORIA.values()
+              if datetime.date.fromtimestamp(os.path.getmtime(os.path.join(PASTA_ACOMPANHA, f))) < fim]
+    if velhos:
+        return None, f"relatórios de departamento do mês anterior ({', '.join(velhos)}): departamentos do portal"
+    cwd = os.getcwd()
+    os.chdir(pasta_dep)
+    try:
+        dep = ed_dep.extrair()
+        minimos = {}
+        for r in dep:  # mínimo do bloco de cada supervisor (antes das metas do Performance)
+            minimos.setdefault(r["supervisor"], {k: c["meta"] for k, c in r["categorias"].items()})
+        no_fech = {r["codigo"]: r for r in rcas_fech}
+        dep = [r for r in dep if r["codigo"] in no_fech]
+        faltam = [r for c, r in no_fech.items() if c not in {d["codigo"] for d in dep}]
+        if faltam:
+            colD = {}
+            for chave, arq in RELATORIO_CATEGORIA.items():
+                s = xlrd.open_workbook(os.path.join(PASTA_ACOMPANHA, arq)).sheet_by_index(0)
+                colD[chave] = {str(int(s.cell_value(i, 0))): s.cell_value(i, 3) for i in range(s.nrows)
+                               if isinstance(s.cell_value(i, 0), float)}
+            modelo = dep[0]["categorias"]
+            for r in faltam:
+                mins = minimos.get(r["supervisor"], {})
+                cats = {k: {"label": modelo[k]["label"], "meta": mins.get(k, 0), "real": colD[k].get(r["codigo"], 0) or 0}
+                        for k in modelo}
+                for c in cats.values():
+                    c["bateu"] = c["real"] >= c["meta"] if c["meta"] else False
+                ating = sum(c["bateu"] for c in cats.values())
+                dep.append({"codigo": r["codigo"], "nome": r["nome"], "rota": "", "supervisor": r["supervisor"],
+                            "categorias": cats, "categorias_atingidas": ating, "total_categorias": len(cats),
+                            "bateu": ating == len(cats), "media_pedidos_atual": dep[0].get("media_pedidos_atual", 0),
+                            "posit_atual": 0})
+        ed_dep.aplicar_metas_enviadas(dep)
+    finally:
+        os.chdir(cwd)
+        sys.path.remove(pasta_dep)
+        sys.modules.pop("extrair_dados", None)  # o extrair_dados do resultados tem o mesmo nome
+    return dep, f"departamentos da RESULTADO (salva {datetime.datetime.fromtimestamp(os.path.getmtime(caminho)):%d/%m %H:%M}): {len(dep)} RCAs" + (f", {len(faltam)} lidos direto dos 1464" if faltam else "")
+
+
 def main():
     mes = sys.argv[1] if len(sys.argv) > 1 else "2026-11"
     titulo = sys.argv[2] if len(sys.argv) > 2 else f"{MESES_PT[int(mes[5:7]) - 1]} {mes[:4]}"
@@ -202,6 +270,10 @@ def main():
     json.dump({"mes": d, "quinzenas": quinzenas}, open(os.path.join(pasta, "portal.json"), "w", encoding="utf-8"), ensure_ascii=False)
     rcas, deptos, totais = montar(d, quinzenas)
     print(premios_da_soma(rcas, mes))
+    dep_res, msg = departamentos_do_resultado(mes, rcas)
+    print(msg)
+    if dep_res:
+        deptos = dep_res
     for nome, obj in (("pilares.json", rcas), ("departamentos.json", deptos), ("totais.json", totais)):
         json.dump(obj, open(os.path.join(pasta, nome), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"portal {d.get('dataInicial')} a {d.get('dataFinal')} (gerado {d.get('generatedAt')}): {len(rcas)} vendedores")
@@ -222,8 +294,12 @@ def main():
     ex.main()
 
     saida = json.load(open(ex.CAMINHO_SAIDA, encoding="utf-8"))
-    saida["departamentos_fonte"] = "portal"
-    saida["departamentos_categorias"] = [[chave, rotulo] for _, chave, rotulo in DEPARTAMENTOS]
+    if dep_res:  # formato oficial (clientes por categoria) — slide antigo
+        saida.pop("departamentos_fonte", None)
+        saida.pop("departamentos_categorias", None)
+    else:
+        saida["departamentos_fonte"] = "portal"
+        saida["departamentos_categorias"] = [[chave, rotulo] for _, chave, rotulo in DEPARTAMENTOS]
     saida["data_reuniao"] = cfg.get("data_reuniao", "")
     saida["fonte"] = f"Portal T&T · Pilares por Equipes · {d.get('dataInicial')} a {d.get('dataFinal')}"
     json.dump(saida, open(ex.CAMINHO_SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
