@@ -6258,9 +6258,9 @@
     {
       "mes": "Novembro",
       "meta": 11343000,
-      "faturamento": 10755088.908254528,
-      "pct_meta": -0.051830299898216636,
-      "saldo_meta": -587911.0917454716
+      "faturamento": 10753995.708254527,
+      "pct_meta": -0.05192667651815852,
+      "saldo_meta": -589004.2917454727
     },
     {
       "mes": "Dezembro",
@@ -6272,9 +6272,9 @@
   ],
   "evolucao_total_faturamento": {
     "meta": 153343000.0,
-    "faturamento": 138682047.49841622,
-    "pct_meta": -0.09560888010267043,
-    "saldo_meta": -14660952.501583785
+    "faturamento": 138680954.2984162,
+    "pct_meta": -0.0956160092184436,
+    "saldo_meta": -14662045.701583803
   },
   "evolucao_operacional": [
     {
@@ -6387,10 +6387,10 @@
     }
   ],
   "evolucao_total_operacional": {
-    "margem_pct": 0.12246679809657422,
+    "margem_pct": 0.12246679365685945,
     "peso": 12877642.669,
-    "preco_medio": 10.76921072148257,
-    "variacao_pct": 0.020778267439106157,
+    "preco_medio": 10.769125830169143,
+    "variacao_pct": 0.020770220869112954,
     "cli_atendidos": 3570,
     "cresc_mensal": -191
   },
@@ -6772,6 +6772,116 @@
         "n": 7
       }
     ]
+  },
+  "equipes_portal": {
+    "FLAVIANE": {
+      "financeiro": {
+        "meta": 1857500,
+        "real": 1775745.3200901
+      },
+      "margem": {
+        "meta": 13.5,
+        "real": 10.969283551434485
+      },
+      "mix": {
+        "meta": 2.5142857142857147,
+        "real": 2.5518207282913163
+      },
+      "positivacao": {
+        "meta": 620,
+        "real": 587
+      }
+    },
+    "IDEGLAN": {
+      "financeiro": {
+        "meta": 2328000,
+        "real": 2275458.320004
+      },
+      "margem": {
+        "meta": 13.5,
+        "real": 13.038512463265139
+      },
+      "mix": {
+        "meta": 2.707142857142857,
+        "real": 2.799137931034483
+      },
+      "positivacao": {
+        "meta": 640,
+        "real": 660
+      }
+    },
+    "LEANDRO": {
+      "financeiro": {
+        "meta": 2167000,
+        "real": 1966122.7644260002
+      },
+      "margem": {
+        "meta": 13.5,
+        "real": 13.788299644581492
+      },
+      "mix": {
+        "meta": 2.8214285714285716,
+        "real": 2.8461538461538463
+      },
+      "positivacao": {
+        "meta": 662,
+        "real": 668
+      }
+    },
+    "LUCAS": {
+      "financeiro": {
+        "meta": 1842500,
+        "real": 1641256.984780928
+      },
+      "margem": {
+        "meta": 13.5,
+        "real": 11.062737551394079
+      },
+      "mix": {
+        "meta": 2.407142857142857,
+        "real": 2.2805919180421172
+      },
+      "positivacao": {
+        "meta": 559,
+        "real": 473
+      }
+    },
+    "RICHARD": {
+      "financeiro": {
+        "meta": 1527500,
+        "real": 1690316.2237334999
+      },
+      "margem": {
+        "meta": 13.5,
+        "real": 12.46868552182382
+      },
+      "mix": {
+        "meta": 2.1999999999999997,
+        "real": 2.2060399415489527
+      },
+      "positivacao": {
+        "meta": 487,
+        "real": 503
+      }
+    },
+    "RODRIGO": {
+      "financeiro": {
+        "meta": 1620500,
+        "real": 1405096.09522
+      },
+      "margem": {
+        "meta": 13.5,
+        "real": 11.96848281080386
+      },
+      "mix": {
+        "meta": 2.6916666666666664,
+        "real": 2.830952380952381
+      },
+      "positivacao": {
+        "meta": 525,
+        "real": 488
+      }
+    }
   },
   "data_reuniao": "",
   "fonte": "Portal T&T · Pilares por Equipes · 2026-11-01 a 2026-11-30"

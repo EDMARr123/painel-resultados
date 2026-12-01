@@ -291,6 +291,13 @@ def main():
     ex.CAMINHO_DEPARTAMENTOS = os.path.join(pasta, "departamentos.json")
     nome_mes = MESES_PT[int(mes[5:7]) - 1]
     ex._mes_vigente = lambda: nome_mes  # no dia 1º o extrator gravaria no mês do calendário
+    _gerente_original = ex._dados_painel_gerente
+
+    def _gerente_portal():  # Evolução Anual com o total do gerente no portal (não a soma RCA a RCA)
+        g = _gerente_original()
+        g["meta_financeiro"], g["real_financeiro"] = totais["financeiro"]["meta"], totais["financeiro"]["real"]
+        return g
+    ex._dados_painel_gerente = _gerente_portal
     ex.main()
 
     saida = json.load(open(ex.CAMINHO_SAIDA, encoding="utf-8"))
@@ -300,6 +307,18 @@ def main():
     else:
         saida["departamentos_fonte"] = "portal"
         saida["departamentos_categorias"] = [[chave, rotulo] for _, chave, rotulo in DEPARTAMENTOS]
+    # 01/12/2026: slide de equipe com os números da supervisão no portal (= 3309 SUP): margem e mix ponderados pela
+    # venda, não a média simples dos vendedores (Flaviane: mix 2,55 = 101,5% no portal x 2,51 = 99,9% na média)
+    equipes = {}
+    for sp in d["supervisors"]:
+        s = sp.get("summary") or {}
+        equipes[str(sp["nome"]).split()[0].upper()] = {
+            "financeiro": {"meta": s.get("finMeta") or 0, "real": s.get("finReal") or 0},
+            "margem": {"meta": s.get("marginMeta") or 0, "real": (s["profit"] / s["marginBase"] * 100) if s.get("marginBase") else 0},
+            "mix": {"meta": s.get("mixMeta") or 0, "real": s.get("mixReal") or 0},
+            "positivacao": {"meta": s.get("posMeta") or 0, "real": s.get("posReal") or 0},
+        }
+    saida["equipes_portal"] = equipes
     saida["data_reuniao"] = cfg.get("data_reuniao", "")
     saida["fonte"] = f"Portal T&T · Pilares por Equipes · {d.get('dataInicial')} a {d.get('dataFinal')}"
     json.dump(saida, open(ex.CAMINHO_SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

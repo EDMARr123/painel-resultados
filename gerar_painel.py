@@ -1130,12 +1130,23 @@ function agregarTime(rcas, nomeSupervisor) {
     const real = somarReal(campo) / (rcas.length || 1);
     return { meta, real, pct: meta ? real / meta : 0 };
   };
+  // 01/12/2026: fechamento pelo portal traz o resultado da supervisão (= 3309 SUP), com margem e mix ponderados
+  const eq = (DADOS.equipes_portal || {})[nomeSupervisor];
+  const doPortal = campo => {
+    const p = eq[campo];
+    return { meta: p.meta, real: p.real, pct: p.meta ? p.real / p.meta : 0 };
+  };
   return {
     codigo: "EQUIPE",
     nome: nomeSupervisor,
     rota: `${rcas.length} RCA${rcas.length > 1 ? "s" : ""}`,
     supervisor: nomeSupervisor,
-    pilares: {
+    pilares: eq ? {
+      positivacao: doPortal("positivacao"),
+      margem: doPortal("margem"),
+      mix: doPortal("mix"),
+      financeiro: doPortal("financeiro"),
+    } : {
       positivacao: pilar("positivacao"),
       margem: pilarMedia("margem"),
       mix: pilarMedia("mix"),
