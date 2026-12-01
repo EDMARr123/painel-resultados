@@ -56,7 +56,7 @@
       "positivacao_pct": 1.0356969262984301,
       "margem_pct": 0.9220155975015565,
       "mix_pct": 0.9961038961038959,
-      "recompra_pct": 0.2280969669472717
+      "recompra_pct": 0.2173368449459319
     },
     {
       "supervisor": "IDEGLAN",
@@ -66,7 +66,7 @@
       "positivacao_pct": 1.0304761904761905,
       "margem_pct": 0.9634296884806,
       "mix_pct": 1.028499935823386,
-      "recompra_pct": 0.2724061212792572
+      "recompra_pct": 0.24733170843983707
     },
     {
       "supervisor": "LEANDRO",
@@ -76,7 +76,7 @@
       "positivacao_pct": 1.0084557121817799,
       "margem_pct": 1.0197493702682932,
       "mix_pct": 1.0019622551183043,
-      "recompra_pct": 0.2930393991780131
+      "recompra_pct": 0.2852880764266903
     },
     {
       "supervisor": "FLAVIANE",
@@ -86,7 +86,7 @@
       "positivacao_pct": 0.9356610470275066,
       "margem_pct": 0.8403550410078654,
       "mix_pct": 0.9992527472527473,
-      "recompra_pct": 0.29568970162322356
+      "recompra_pct": 0.23627743896838663
     },
     {
       "supervisor": "RODRIGO",
@@ -96,7 +96,7 @@
       "positivacao_pct": 0.9216447368421052,
       "margem_pct": 0.8958880617174363,
       "mix_pct": 1.0252012578616354,
-      "recompra_pct": 0.23858439388964178
+      "recompra_pct": 0.19159930877578402
     },
     {
       "supervisor": "LUCAS",
@@ -106,7 +106,7 @@
       "positivacao_pct": 0.8449355036699595,
       "margem_pct": 0.8347493209525964,
       "mix_pct": 0.9472181729834792,
-      "recompra_pct": 0.30375594110052934
+      "recompra_pct": 0.2552243213695365
     }
   ],
   "departamentos_por_supervisor": [
@@ -198,20 +198,20 @@
       },
       "industrializado": {
         "meta": 63125.0,
-        "real": 30224.288434,
-        "participacao_pct": 0.12177148394842977,
-        "margem_pct": 0.2328011512057211,
+        "real": 30224.29,
+        "participacao_pct": 0.12177149025773112,
+        "margem_pct": 0.2349396455797139,
         "premio": 0
       },
       "thermo": {
         "meta": 7575.0,
         "real": 8001.44,
         "participacao_pct": 0.03223722618489368,
-        "margem_pct": 0.13704813518892328,
+        "margem_pct": 0.13704840345237856,
         "premio": 0
       },
-      "recompra_pct": 0.32673267326732675,
-      "recompra_contagem": 33,
+      "recompra_pct": 0.31683168316831684,
+      "recompra_contagem": 32,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -273,16 +273,16 @@
       "industrializado": {
         "meta": 53250.0,
         "real": 61612.63,
-        "participacao_pct": 0.2860380698794834,
-        "margem_pct": 0.20487250718475056,
+        "participacao_pct": 0.28603806987948344,
+        "margem_pct": 0.20533839874543208,
         "premio": 616.1263
       },
       "thermo": {
         "meta": 6390.0,
-        "real": 8818.164,
-        "participacao_pct": 0.040938531765982805,
-        "margem_pct": 0.15175439747102445,
-        "premio": 176.36328
+        "real": 8818.16,
+        "participacao_pct": 0.040938513195889634,
+        "margem_pct": 0.15711898271302782,
+        "premio": 176.3632
       },
       "recompra_pct": 0.25892857142857145,
       "recompra_contagem": 29,
@@ -348,14 +348,14 @@
         "meta": 66750.0,
         "real": 73440.33,
         "participacao_pct": 0.30778355721510947,
-        "margem_pct": 0.12975705578175573,
-        "premio": 0
+        "margem_pct": 0.18535316466851393,
+        "premio": 734.4033000000001
       },
       "thermo": {
         "meta": 8010.0,
         "real": 11218.86,
         "participacao_pct": 0.04701749895048542,
-        "margem_pct": 0.07589238165531088,
+        "margem_pct": 0.08764640418652173,
         "premio": 0
       },
       "recompra_pct": 0.36,
@@ -422,18 +422,18 @@
         "meta": 112500.0,
         "real": 113965.42,
         "participacao_pct": 0.21742285018070745,
-        "margem_pct": 0.1991704152671116,
+        "margem_pct": 0.1990741014348188,
         "premio": 0
       },
       "thermo": {
         "meta": 13500.0,
         "real": 11140.78,
         "participacao_pct": 0.02125434312299487,
-        "margem_pct": 0.18240273021989936,
+        "margem_pct": 0.1824028546511106,
         "premio": 0
       },
-      "recompra_pct": 0.32,
-      "recompra_contagem": 32,
+      "recompra_pct": 0.3,
+      "recompra_contagem": 30,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -494,20 +494,20 @@
       },
       "industrializado": {
         "meta": 51250.0,
-        "real": 35075.005455000006,
-        "participacao_pct": 0.28121274906653687,
-        "margem_pct": 0.1694606422057443,
+        "real": 35075.01,
+        "participacao_pct": 0.28121278550593093,
+        "margem_pct": 0.17014223977166668,
         "premio": 0
       },
       "thermo": {
         "meta": 6150.0,
         "real": 2130.86,
-        "participacao_pct": 0.017084102787801567,
-        "margem_pct": 0.17449209777339936,
+        "participacao_pct": 0.01708410278780157,
+        "margem_pct": 0.17448908839060287,
         "premio": 0
       },
-      "recompra_pct": 0.16666666666666666,
-      "recompra_contagem": 11,
+      "recompra_pct": 0.15151515151515152,
+      "recompra_contagem": 10,
       "recompra_premio": 150,
       "media_pedidos": 0,
       "sku": {
@@ -569,20 +569,20 @@
       "industrializado": {
         "meta": 52500.0,
         "real": 9473.48,
-        "participacao_pct": 0.09510070948983307,
-        "margem_pct": 0.2058697719512546,
+        "participacao_pct": 0,
+        "margem_pct": 0.2058697456478506,
         "premio": 0
       },
       "thermo": {
         "meta": 6300.0,
         "real": 2482.95,
-        "participacao_pct": 0.0249254029805078,
-        "margem_pct": 0.1426452303349777,
+        "participacao_pct": 0,
+        "margem_pct": 0.15348112957892815,
         "premio": 0
       },
-      "recompra_pct": 0.3541666666666667,
+      "recompra_pct": 0,
       "recompra_contagem": 17,
-      "recompra_premio": 0,
+      "recompra_premio": 150,
       "media_pedidos": 0,
       "sku": {
         "meta": 0,
@@ -644,18 +644,18 @@
         "meta": 65000.0,
         "real": 51190.18,
         "participacao_pct": 0.1574975032823429,
-        "margem_pct": 0.218569866984492,
+        "margem_pct": 0.2204946274702564,
         "premio": 0
       },
       "thermo": {
         "meta": 7800.0,
         "real": 7367.5,
         "participacao_pct": 0.022667684611241086,
-        "margem_pct": 0.16312494093620358,
+        "margem_pct": 0.16312474609406175,
         "premio": 0
       },
-      "recompra_pct": 0.2833333333333333,
-      "recompra_contagem": 17,
+      "recompra_pct": 0.26666666666666666,
+      "recompra_contagem": 16,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -716,20 +716,20 @@
       },
       "industrializado": {
         "meta": 83750.0,
-        "real": 99578.62000000001,
-        "participacao_pct": 0.3076263254057547,
-        "margem_pct": 0.18468680764232479,
-        "premio": 995.7862000000001
+        "real": 99578.62,
+        "participacao_pct": 0.30762632540575463,
+        "margem_pct": 0.19504046865629426,
+        "premio": 995.7862
       },
       "thermo": {
         "meta": 10050.0,
         "real": 25945.67,
         "participacao_pct": 0.08015346188057562,
-        "margem_pct": 0.1505297632640037,
+        "margem_pct": 0.1536912204767934,
         "premio": 518.9134
       },
-      "recompra_pct": 0.3157894736842105,
-      "recompra_contagem": 30,
+      "recompra_pct": 0.28421052631578947,
+      "recompra_contagem": 27,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -792,19 +792,19 @@
         "meta": 75000.0,
         "real": 52673.29,
         "participacao_pct": 0.2018745827745452,
-        "margem_pct": 0.20686489836853603,
+        "margem_pct": 0.2071519132556006,
         "premio": 0
       },
       "thermo": {
         "meta": 9000.0,
         "real": 9801.35,
         "participacao_pct": 0.03756445518928642,
-        "margem_pct": 0.1366942242428541,
+        "margem_pct": 0.14119474984098518,
         "premio": 0
       },
-      "recompra_pct": 0.21333333333333335,
-      "recompra_contagem": 16,
-      "recompra_premio": 0,
+      "recompra_pct": 0.2,
+      "recompra_contagem": 15,
+      "recompra_premio": 150,
       "media_pedidos": 0,
       "sku": {
         "meta": 0,
@@ -864,21 +864,21 @@
       },
       "industrializado": {
         "meta": 121250.0,
-        "real": 151028.245268,
-        "participacao_pct": 0.2910683571851562,
-        "margem_pct": 0.19111167589310982,
-        "premio": 1510.28245268
+        "real": 151028.25,
+        "participacao_pct": 0.29106836630487726,
+        "margem_pct": 0.194010320796154,
+        "premio": 1510.2825
       },
       "thermo": {
         "meta": 14550.0,
         "real": 26873.47,
         "participacao_pct": 0.05179174763557898,
-        "margem_pct": 0.1512806634065674,
+        "margem_pct": 0.16159586768243928,
         "premio": 537.4694000000001
       },
-      "recompra_pct": 0.2336448598130841,
-      "recompra_contagem": 25,
-      "recompra_premio": 0,
+      "recompra_pct": 0.19626168224299065,
+      "recompra_contagem": 21,
+      "recompra_premio": 150,
       "media_pedidos": 0,
       "sku": {
         "meta": 0,
@@ -940,18 +940,18 @@
         "meta": 52000.0,
         "real": 55477.42,
         "participacao_pct": 0.2628479489289188,
-        "margem_pct": 0.20914953068133574,
+        "margem_pct": 0.21492564618888754,
         "premio": 554.7742
       },
       "thermo": {
         "meta": 6240.0,
         "real": 8547.44,
         "participacao_pct": 0.040497144110036076,
-        "margem_pct": 0.16552738987044355,
+        "margem_pct": 0.16582347933623923,
         "premio": 170.9488
       },
-      "recompra_pct": 0.2857142857142857,
-      "recompra_contagem": 26,
+      "recompra_pct": 0.27472527472527475,
+      "recompra_contagem": 25,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1014,18 +1014,18 @@
         "meta": 76250.0,
         "real": 89846.3,
         "participacao_pct": 0.27198448329556596,
-        "margem_pct": 0.20215993173105457,
+        "margem_pct": 0.20258516899869214,
         "premio": 898.4630000000001
       },
       "thermo": {
         "meta": 9150.0,
         "real": 15898.68,
         "participacao_pct": 0.04812879623180418,
-        "margem_pct": 0.1480299439777902,
-        "premio": 0
+        "margem_pct": 0.15209977631149252,
+        "premio": 317.97360000000003
       },
-      "recompra_pct": 0.2553191489361702,
-      "recompra_contagem": 24,
+      "recompra_pct": 0.22340425531914893,
+      "recompra_contagem": 21,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1086,20 +1086,20 @@
       },
       "industrializado": {
         "meta": 77500.0,
-        "real": 67408.07999999999,
-        "participacao_pct": 0.254849229759495,
-        "margem_pct": 0.19354053378139782,
-        "premio": 674.0807999999998
+        "real": 67408.08,
+        "participacao_pct": 0.25484922975949503,
+        "margem_pct": 0.19904151939982068,
+        "premio": 674.0808000000001
       },
       "thermo": {
         "meta": 9300.0,
         "real": 8315.95,
         "participacao_pct": 0.031440050691526486,
-        "margem_pct": 0.1567111663536276,
+        "margem_pct": 0.15671169551139688,
         "premio": 166.31900000000002
       },
-      "recompra_pct": 0.2268041237113402,
-      "recompra_contagem": 22,
+      "recompra_pct": 0.20618556701030927,
+      "recompra_contagem": 20,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1160,20 +1160,20 @@
       },
       "industrializado": {
         "meta": 96250.0,
-        "real": 86913.87999999999,
-        "participacao_pct": 0.23742985122983498,
-        "margem_pct": 0.16334492468342407,
+        "real": 86913.88,
+        "participacao_pct": 0.237429851229835,
+        "margem_pct": 0.18706779548574112,
         "premio": 0
       },
       "thermo": {
         "meta": 11550.0,
         "real": 11217.38,
         "participacao_pct": 0.03064344687624723,
-        "margem_pct": 0.162733996628804,
+        "margem_pct": 0.16305653195943853,
         "premio": 224.3476
       },
-      "recompra_pct": 0.37623762376237624,
-      "recompra_contagem": 38,
+      "recompra_pct": 0.3465346534653465,
+      "recompra_contagem": 35,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1236,14 +1236,14 @@
         "meta": 63000.0,
         "real": 48876.09,
         "participacao_pct": 0.2574708200537982,
-        "margem_pct": 0.2090350910221524,
+        "margem_pct": 0.21053746589733502,
         "premio": 488.7609
       },
       "thermo": {
         "meta": 7560.0,
         "real": 6408.41,
         "participacao_pct": 0.033758399617092136,
-        "margem_pct": 0.16858811643568114,
+        "margem_pct": 0.1685872076249803,
         "premio": 128.1682
       },
       "recompra_pct": 0.42424242424242425,
@@ -1310,14 +1310,14 @@
         "meta": 94000.0,
         "real": 104835.93,
         "participacao_pct": 0.2785265395299339,
-        "margem_pct": 0.22955707400604056,
+        "margem_pct": 0.22955704945623126,
         "premio": 1048.3592999999998
       },
       "thermo": {
         "meta": 11280.0,
         "real": 19038.3,
         "participacao_pct": 0.05058067227078294,
-        "margem_pct": 0.16347938696804776,
+        "margem_pct": 0.1634790816121187,
         "premio": 380.766
       },
       "recompra_pct": 0.1485148514851485,
@@ -1382,20 +1382,20 @@
       },
       "industrializado": {
         "meta": 84750.0,
-        "real": 104955.9052488,
-        "participacao_pct": 0.3620101869704234,
-        "margem_pct": 0.20355867562612068,
-        "premio": 1049.5590524880001
+        "real": 104955.91,
+        "participacao_pct": 0.3620102033580939,
+        "margem_pct": 0.20845019420948474,
+        "premio": 1049.5591
       },
       "thermo": {
         "meta": 10170.0,
         "real": 13479.75,
-        "participacao_pct": 0.046493875749505365,
-        "margem_pct": 0.12982186104253157,
+        "participacao_pct": 0.04649387574950535,
+        "margem_pct": 0.13141610332595188,
         "premio": 0
       },
-      "recompra_pct": 0.28,
-      "recompra_contagem": 28,
+      "recompra_pct": 0.27,
+      "recompra_contagem": 27,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1458,18 +1458,18 @@
         "meta": 61250.0,
         "real": 57166.62,
         "participacao_pct": 0.2593433077304572,
-        "margem_pct": 0.2385122359849224,
+        "margem_pct": 0.23909981927215565,
         "premio": 571.6662
       },
       "thermo": {
         "meta": 7350.0,
         "real": 7160.32,
         "participacao_pct": 0.03248366045095105,
-        "margem_pct": 0.15060936481956222,
+        "margem_pct": 0.15060848338845184,
         "premio": 143.2064
       },
-      "recompra_pct": 0.325,
-      "recompra_contagem": 26,
+      "recompra_pct": 0.3125,
+      "recompra_contagem": 25,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1530,20 +1530,20 @@
       },
       "industrializado": {
         "meta": 95750.0,
-        "real": 51731.2653712,
-        "participacao_pct": 0.12846486818729091,
-        "margem_pct": 0.21294543025067292,
+        "real": 51731.27,
+        "participacao_pct": 0.12846487968204515,
+        "margem_pct": 0.2141060249461749,
         "premio": 0
       },
       "thermo": {
         "meta": 11490.0,
         "real": 7074.99,
         "participacao_pct": 0.01756940703566088,
-        "margem_pct": 0.1483835921641481,
+        "margem_pct": 0.1483921642934676,
         "premio": 0
       },
-      "recompra_pct": 0.28,
-      "recompra_contagem": 28,
+      "recompra_pct": 0.27,
+      "recompra_contagem": 27,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1606,18 +1606,18 @@
         "meta": 59250.0,
         "real": 52548.08,
         "participacao_pct": 0.26500824248614674,
-        "margem_pct": 0.21397021535678856,
+        "margem_pct": 0.21652094547294662,
         "premio": 525.4808
       },
       "thermo": {
         "meta": 7110.0,
         "real": 11574.87,
         "participacao_pct": 0.05837389217085811,
-        "margem_pct": 0.15060761576802542,
+        "margem_pct": 0.15717495121999459,
         "premio": 231.49740000000003
       },
-      "recompra_pct": 0.325,
-      "recompra_contagem": 26,
+      "recompra_pct": 0.3125,
+      "recompra_contagem": 25,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1678,20 +1678,20 @@
       },
       "industrializado": {
         "meta": 83750.0,
-        "real": 111709.943975,
-        "participacao_pct": 0.3871205687518159,
-        "margem_pct": 0.20422622935222853,
-        "premio": 1117.09943975
+        "real": 111709.94,
+        "participacao_pct": 0.38712055497681774,
+        "margem_pct": 0.20494948402324942,
+        "premio": 1117.0994
       },
       "thermo": {
         "meta": 10050.0,
         "real": 7111.47,
-        "participacao_pct": 0.02464414727195262,
-        "margem_pct": 0.16029459751041739,
+        "participacao_pct": 0.024644147271952615,
+        "margem_pct": 0.1599145483654681,
         "premio": 0
       },
-      "recompra_pct": 0.26851851851851855,
-      "recompra_contagem": 29,
+      "recompra_pct": 0.25925925925925924,
+      "recompra_contagem": 28,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1753,19 +1753,19 @@
       "industrializado": {
         "meta": 83750.0,
         "real": 54105,
-        "participacao_pct": 0.2013275749789398,
-        "margem_pct": 0.23111294474880353,
+        "participacao_pct": 0.20132757497893977,
+        "margem_pct": 0.2291898484309299,
         "premio": 0
       },
       "thermo": {
         "meta": 10050.0,
         "real": 9243.15,
-        "participacao_pct": 0.034394251449340864,
-        "margem_pct": 0.16341818573939018,
+        "participacao_pct": 0.03439425144934086,
+        "margem_pct": 0.16341777753428208,
         "premio": 184.863
       },
-      "recompra_pct": 0.28169014084507044,
-      "recompra_contagem": 20,
+      "recompra_pct": 0.2676056338028169,
+      "recompra_contagem": 19,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1828,18 +1828,18 @@
         "meta": 68625.0,
         "real": 74129.86,
         "participacao_pct": 0.3925785725244881,
-        "margem_pct": 0.1916289564645978,
+        "margem_pct": 0.19024378245969698,
         "premio": 741.2986
       },
       "thermo": {
         "meta": 8235.0,
-        "real": 2733.144842496,
-        "participacao_pct": 0.014474249658231466,
-        "margem_pct": 0.10912584876043761,
+        "real": 2733.14,
+        "participacao_pct": 0.014474224013232714,
+        "margem_pct": 0.11090230509440172,
         "premio": 0
       },
-      "recompra_pct": 0.3717948717948718,
-      "recompra_contagem": 29,
+      "recompra_pct": 0.358974358974359,
+      "recompra_contagem": 28,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -1901,18 +1901,18 @@
       "industrializado": {
         "meta": 55250.0,
         "real": 19963.3,
-        "participacao_pct": 0.10807577916082163,
-        "margem_pct": 0.1925568941937504,
+        "participacao_pct": 0,
+        "margem_pct": 0.20634794676230878,
         "premio": 0
       },
       "thermo": {
         "meta": 6630.0,
         "real": 7790.4,
-        "participacao_pct": 0.04217506874987927,
-        "margem_pct": 0.09790859616791739,
+        "participacao_pct": 0,
+        "margem_pct": 0.09790827790716775,
         "premio": 0
       },
-      "recompra_pct": 0.21951219512195122,
+      "recompra_pct": 0,
       "recompra_contagem": 18,
       "recompra_premio": 0,
       "media_pedidos": 0,
@@ -1976,18 +1976,18 @@
         "meta": 68250.0,
         "real": 33648.7,
         "participacao_pct": 0.1353538005979711,
-        "margem_pct": 0.2243801430148919,
+        "margem_pct": 0.22016676244138395,
         "premio": 0
       },
       "thermo": {
         "meta": 8190.0,
-        "real": 3955.008634368,
-        "participacao_pct": 0.015909246124203916,
-        "margem_pct": 0.12947553994953623,
+        "real": 3955.01,
+        "participacao_pct": 0.01590925161753595,
+        "margem_pct": 0.12544854643003847,
         "premio": 0
       },
-      "recompra_pct": 0.3188405797101449,
-      "recompra_contagem": 22,
+      "recompra_pct": 0.30434782608695654,
+      "recompra_contagem": 21,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -2048,20 +2048,20 @@
       },
       "industrializado": {
         "meta": 56750.0,
-        "real": 47186.659002,
-        "participacao_pct": 0.1370386566155002,
-        "margem_pct": 0.2437441862525466,
+        "real": 47186.65,
+        "participacao_pct": 0.13703863047205175,
+        "margem_pct": 0.24464785040905085,
         "premio": 0
       },
       "thermo": {
         "meta": 6810.0,
-        "real": 5209.348352864,
-        "participacao_pct": 0.015128896921657314,
-        "margem_pct": 0.1664682513194127,
+        "real": 5209.35,
+        "participacao_pct": 0.01512890170524042,
+        "margem_pct": 0.1665425754488359,
         "premio": 0
       },
-      "recompra_pct": 0.4027777777777778,
-      "recompra_contagem": 29,
+      "recompra_pct": 0.3472222222222222,
+      "recompra_contagem": 25,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -2124,14 +2124,14 @@
         "meta": 61500.0,
         "real": 23084.46,
         "participacao_pct": 0.13060485294517013,
-        "margem_pct": 0.17582678204171162,
+        "margem_pct": 0.17582671377194867,
         "premio": 0
       },
       "thermo": {
         "meta": 7380.0,
         "real": 8492.95,
         "participacao_pct": 0.048050527749866484,
-        "margem_pct": 0.11508135413722638,
+        "margem_pct": 0.1150811081708947,
         "premio": 0
       },
       "recompra_pct": 0.27586206896551724,
@@ -2196,20 +2196,20 @@
       },
       "industrializado": {
         "meta": 66500.0,
-        "real": 14180.130000000001,
-        "participacao_pct": 0.061842978888797404,
-        "margem_pct": 0.2028876570730749,
+        "real": 14180.13,
+        "participacao_pct": 0.0618429788887974,
+        "margem_pct": 0.22357413431337403,
         "premio": 0
       },
       "thermo": {
         "meta": 7980.0,
         "real": 2220.28,
         "participacao_pct": 0.009683178445276532,
-        "margem_pct": 0.07720675718758303,
+        "margem_pct": 0.07720699429621503,
         "premio": 0
       },
-      "recompra_pct": 0.2558139534883721,
-      "recompra_contagem": 11,
+      "recompra_pct": 0.23255813953488372,
+      "recompra_contagem": 10,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -2270,16 +2270,16 @@
       },
       "industrializado": {
         "meta": 55500.0,
-        "real": 27136.210000000003,
-        "participacao_pct": 0.10298828084885071,
-        "margem_pct": 0.2728207320204681,
+        "real": 27136.21,
+        "participacao_pct": 0.10298828084885073,
+        "margem_pct": 0.27319408759821523,
         "premio": 0
       },
       "thermo": {
         "meta": 6660.0,
         "real": 8091.46,
-        "participacao_pct": 0.030708988283818614,
-        "margem_pct": 0.23184282014326846,
+        "participacao_pct": 0.03070898828381862,
+        "margem_pct": 0.2318427516191145,
         "premio": 161.82920000000001
       },
       "recompra_pct": 0.21176470588235294,
@@ -2346,18 +2346,18 @@
         "meta": 54750.0,
         "real": 11174.2,
         "participacao_pct": 0.04440628167154588,
-        "margem_pct": 0.18617397718599016,
+        "margem_pct": 0.18355398080451185,
         "premio": 0
       },
       "thermo": {
         "meta": 6570.0,
         "real": 19082.07,
         "participacao_pct": 0.07583216474523057,
-        "margem_pct": 0.1557915822969567,
+        "margem_pct": 0.15579158317478134,
         "premio": 381.6414
       },
-      "recompra_pct": 0.4090909090909091,
-      "recompra_contagem": 27,
+      "recompra_pct": 0.3939393939393939,
+      "recompra_contagem": 26,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -2420,14 +2420,14 @@
         "meta": 42500.0,
         "real": 45941.33,
         "participacao_pct": 0.23540255618049352,
-        "margem_pct": 0.18766942691389965,
+        "margem_pct": 0.1879710902781107,
         "premio": 0
       },
       "thermo": {
         "meta": 5100.0,
         "real": 19279.95,
         "participacao_pct": 0.09879012020401033,
-        "margem_pct": 0.16573544864317852,
+        "margem_pct": 0.16721842964323042,
         "premio": 385.59900000000005
       },
       "recompra_pct": 0.06779661016949153,
@@ -2494,18 +2494,18 @@
         "meta": 52250.0,
         "real": 24127.72,
         "participacao_pct": 0.10755731289221396,
-        "margem_pct": 0.23547819645656598,
+        "margem_pct": 0.23480434881059462,
         "premio": 0
       },
       "thermo": {
         "meta": 6270.0,
         "real": 7226.48,
         "participacao_pct": 0.032214430972728726,
-        "margem_pct": 0.17386903547150645,
+        "margem_pct": 0.1738691086138756,
         "premio": 144.5296
       },
-      "recompra_pct": 0.3626373626373626,
-      "recompra_contagem": 33,
+      "recompra_pct": 0.3516483516483517,
+      "recompra_contagem": 32,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -2566,20 +2566,20 @@
       },
       "industrializado": {
         "meta": 44250.0,
-        "real": 14793.699999999999,
-        "participacao_pct": 0.09336611585074056,
-        "margem_pct": 0.2090308391621475,
+        "real": 14793.7,
+        "participacao_pct": 0.09336611585074057,
+        "margem_pct": 0.2389551372981767,
         "premio": 0
       },
       "thermo": {
         "meta": 5310.0,
         "real": 2274.23,
         "participacao_pct": 0.01435313827177986,
-        "margem_pct": 0.05087914041015144,
+        "margem_pct": 0.1308301327130501,
         "premio": 0
       },
-      "recompra_pct": 0.26229508196721313,
-      "recompra_contagem": 16,
+      "recompra_pct": 0.21311475409836064,
+      "recompra_contagem": 13,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {
@@ -2642,14 +2642,14 @@
         "meta": 77250.0,
         "real": 33687.46,
         "participacao_pct": 0.10599581975588854,
-        "margem_pct": 0.19307850574348234,
+        "margem_pct": 0.2001399453458592,
         "premio": 0
       },
       "thermo": {
         "meta": 9270.0,
         "real": 6359.48,
         "participacao_pct": 0.020009769089779344,
-        "margem_pct": 0.17073757116504137,
+        "margem_pct": 0.1707377888141797,
         "premio": 0
       },
       "recompra_pct": 0.13157894736842105,
@@ -2715,15 +2715,15 @@
       "industrializado": {
         "meta": 55375.0,
         "real": 30706.97,
-        "participacao_pct": 0.10988741887488158,
-        "margem_pct": 0.24150870165562338,
+        "participacao_pct": 0.10988741887488156,
+        "margem_pct": 0.24128290430714602,
         "premio": 0
       },
       "thermo": {
         "meta": 6645.0,
         "real": 24824.04,
-        "participacao_pct": 0.08883486979167321,
-        "margem_pct": 0.1555945019324905,
+        "participacao_pct": 0.08883486979167318,
+        "margem_pct": 0.155719012388709,
         "premio": 496.48080000000004
       },
       "recompra_pct": 0.15151515151515152,
@@ -2789,19 +2789,19 @@
       "industrializado": {
         "meta": 61250.0,
         "real": 31412.1,
-        "participacao_pct": 0.18535592185662841,
-        "margem_pct": 0.2103854273373453,
+        "participacao_pct": 0,
+        "margem_pct": 0.20917942975890344,
         "premio": 0
       },
       "thermo": {
         "meta": 7350.0,
         "real": 6543,
-        "participacao_pct": 0.03860880987606431,
-        "margem_pct": 0.13136459473801232,
+        "participacao_pct": 0,
+        "margem_pct": 0.1349828405913365,
         "premio": 0
       },
-      "recompra_pct": 0.2,
-      "recompra_contagem": 18,
+      "recompra_pct": 0,
+      "recompra_contagem": 13,
       "recompra_premio": 150,
       "media_pedidos": 0,
       "sku": {
@@ -2863,20 +2863,20 @@
       "industrializado": {
         "meta": 43625.0,
         "real": 30182.22,
-        "participacao_pct": 0.33360903609443965,
-        "margem_pct": 0.2045723218161577,
+        "participacao_pct": 0.3336090360944396,
+        "margem_pct": 0.2112405725709946,
         "premio": 301.8222
       },
       "thermo": {
         "meta": 5235.0,
         "real": 4360.79,
-        "participacao_pct": 0.04820052827493376,
-        "margem_pct": 0.15728897023929556,
+        "participacao_pct": 0.048200528274933756,
+        "margem_pct": 0.15736423241850325,
         "premio": 87.2158
       },
-      "recompra_pct": 0.20408163265306123,
-      "recompra_contagem": 10,
-      "recompra_premio": 0,
+      "recompra_pct": 0.1836734693877551,
+      "recompra_contagem": 9,
+      "recompra_premio": 150,
       "media_pedidos": 0,
       "sku": {
         "meta": 0,
@@ -2937,20 +2937,20 @@
       "industrializado": {
         "meta": 52500.0,
         "real": 40481.51,
-        "participacao_pct": 0.178877104100435,
-        "margem_pct": 0.208317667926452,
+        "participacao_pct": 0.17887710410043497,
+        "margem_pct": 0.2236430400545698,
         "premio": 0
       },
       "thermo": {
         "meta": 6300.0,
-        "real": 15526.644,
-        "participacao_pct": 0.06860814023781213,
-        "margem_pct": 0.16096263991295465,
-        "premio": 310.53288000000003
+        "real": 15526.64,
+        "participacao_pct": 0.06860812256286826,
+        "margem_pct": 0.16118286122355285,
+        "premio": 310.5328
       },
-      "recompra_pct": 0.2222222222222222,
-      "recompra_contagem": 20,
-      "recompra_premio": 0,
+      "recompra_pct": 0.18888888888888888,
+      "recompra_contagem": 17,
+      "recompra_premio": 150,
       "media_pedidos": 0,
       "sku": {
         "meta": 0,
@@ -3012,14 +3012,14 @@
         "meta": 104000.0,
         "real": 71215.46,
         "participacao_pct": 0.1895778812131277,
-        "margem_pct": 0.22152496733009197,
+        "margem_pct": 0.23737173960766192,
         "premio": 0
       },
       "thermo": {
         "meta": 12480.0,
         "real": 21336.98,
         "participacao_pct": 0.05679973786431881,
-        "margem_pct": 0.12673363322157521,
+        "margem_pct": 0.14252086534566902,
         "premio": 0
       },
       "recompra_pct": 0.12149532710280374,
@@ -3086,14 +3086,14 @@
         "meta": 85000.0,
         "real": 60058.74,
         "participacao_pct": 0.18591024139530476,
-        "margem_pct": 0.16470779766529334,
+        "margem_pct": 0.18611332472842418,
         "premio": 0
       },
       "thermo": {
         "meta": 10200.0,
         "real": 30542.44,
         "participacao_pct": 0.09454331531433413,
-        "margem_pct": 0.14142232864488533,
+        "margem_pct": 0.14159813954705996,
         "premio": 0
       },
       "recompra_pct": 0.345679012345679,
@@ -3160,18 +3160,18 @@
         "meta": 58750.0,
         "real": 68915.34,
         "participacao_pct": 0.3115040502106885,
-        "margem_pct": 0.1572520537131553,
+        "margem_pct": 0.17170198987452656,
         "premio": 0
       },
       "thermo": {
         "meta": 7050.0,
         "real": 9259.39,
         "participacao_pct": 0.04185334480654593,
-        "margem_pct": 0.12935555929578643,
+        "margem_pct": 0.12934729346403195,
         "premio": 0
       },
-      "recompra_pct": 0.3380281690140845,
-      "recompra_contagem": 24,
+      "recompra_pct": 0.30985915492957744,
+      "recompra_contagem": 22,
       "recompra_premio": 0,
       "media_pedidos": 0,
       "sku": {

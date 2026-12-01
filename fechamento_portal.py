@@ -148,6 +148,48 @@ def montar(d, quinzenas):
     return rcas, deptos, totais
 
 
+CAMINHO_SOMA = r"C:\Users\edmar\Desktop\CONTAR 4 PILARES\SOMA NAO SALVA ENCIMA.xlsx"
+
+
+def premios_da_soma(rcas, mes):
+    """01/12/2026: quando o Edmar exporta os relatórios do mês fechado, a SOMA (aba SOMAR 4 PILARES) recalcula os
+    prêmios com a margem por departamento do WinThor (INDUSTRIALIZADO.xls / THERMOPROCESSADO.xls), o 8110 (recompra)
+    e o 1464-DIA 15 / 8110-DIA 30. Esses são os prêmios oficiais: substituem os do portal (a margem do departamento
+    no portal difere — ex.: Fabiano 12,98% x 18,54%). Só usa a SOMA se ela foi salva depois do fim do mês e está com
+    os dias fechados (F4 = F5)."""
+    import datetime
+    import openpyxl
+    if not os.path.exists(CAMINHO_SOMA):
+        return "SOMA não encontrada: prêmios do portal"
+    ano, m = int(mes[:4]), int(mes[5:7])
+    fim = datetime.date(ano + (m == 12), m % 12 + 1, 1)
+    if datetime.date.fromtimestamp(os.path.getmtime(CAMINHO_SOMA)) < fim:
+        return "SOMA salva antes do fim do mês: prêmios do portal"
+    ws = openpyxl.load_workbook(CAMINHO_SOMA, read_only=True, data_only=True)["SOMAR 4 PILARES"]
+    if ws["F4"].value != ws["F5"].value:
+        return f"SOMA com dias abertos ({ws['F5'].value} de {ws['F4'].value}): prêmios do portal"
+    L = {k: openpyxl.utils.column_index_from_string(k) - 1 for k in
+         ("C", "AJ", "AK", "AL", "AP", "AQ", "AR", "AT", "AU", "AW", "AX", "AZ", "BA", "BC", "BJ", "BL")}
+    num = lambda v: v if isinstance(v, (int, float)) else 0
+    soma = {}
+    for row in ws.iter_rows(min_row=9, max_row=90, values_only=True):
+        if isinstance(row[L["C"]], (int, float)):
+            soma[str(int(row[L["C"]]))] = {k: num(row[i]) for k, i in L.items()}
+    usados = 0
+    for r in rcas:
+        s = soma.get(r["codigo"])
+        if not s:
+            continue
+        usados += 1
+        r["industrializado"].update(real=s["AJ"], participacao_pct=s["AK"], margem_pct=s["AL"], premio=s["BJ"])
+        r["thermo"].update(real=s["AP"], participacao_pct=s["AQ"], margem_pct=s["AR"], premio=s["BL"])
+        r["recompra_contagem"], r["recompra_pct"], r["recompra_premio"] = s["AZ"], s["BA"], s["BC"]
+        r["positivacao_dia15"] = {"resultado": s["AT"], "premio": s["AU"]}
+        if s["AW"]:  # 8110-DIA 30 no formato errado (lista de pedidos) dá 0 na SOMA: aí fica o desafio do portal
+            r["positivacao_dia30"] = {"resultado": s["AW"], "premio": s["AX"]}
+    return f"prêmios da SOMA (salva {datetime.datetime.fromtimestamp(os.path.getmtime(CAMINHO_SOMA)):%d/%m %H:%M}) em {usados} vendedores"
+
+
 def main():
     mes = sys.argv[1] if len(sys.argv) > 1 else "2026-11"
     titulo = sys.argv[2] if len(sys.argv) > 2 else f"{MESES_PT[int(mes[5:7]) - 1]} {mes[:4]}"
@@ -159,6 +201,7 @@ def main():
     quinzenas = [baixar(mes, q["inicio"]) for q in (d.get("desafios") or [])[:2]]
     json.dump({"mes": d, "quinzenas": quinzenas}, open(os.path.join(pasta, "portal.json"), "w", encoding="utf-8"), ensure_ascii=False)
     rcas, deptos, totais = montar(d, quinzenas)
+    print(premios_da_soma(rcas, mes))
     for nome, obj in (("pilares.json", rcas), ("departamentos.json", deptos), ("totais.json", totais)):
         json.dump(obj, open(os.path.join(pasta, nome), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"portal {d.get('dataInicial')} a {d.get('dataFinal')} (gerado {d.get('generatedAt')}): {len(rcas)} vendedores")
