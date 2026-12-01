@@ -1917,7 +1917,7 @@ function montarSlidesCompletos(chaveEscolhida) {
     slideNovosColaboradores(),
     slideEvolucaoFaturamento(),
     slideEvolucaoOperacional(),
-    slideGvResumo(),
+    // slideGvResumo() fora a pedido do Edmar (01/12/2026: "pode retirar esse slide"); a Evolução Anual segue com o GV
     slideResultado4PilaresCapa(),
   ].filter(Boolean);
   const blocosTimes = SUPERVISORES.flatMap(slidesBlocoSupervisor);
