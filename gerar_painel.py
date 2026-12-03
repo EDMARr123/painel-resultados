@@ -899,21 +899,22 @@ function slideEncerramento() {
 function slideCronograma() {
   const pauta = [
     // 01/12/2026: reunião passou para 08:00 às 09:30 (90 min) — tempos de 05/11 aumentados na mesma proporção (×1,5)
-    ["INICIO REUNIÃO", "SUPERVISORES", "VERBAL", "05 MINUTOS - 08:05 HS"],
-    ["APRESENTAÇÃO RESULTADOS ANUAL", "SUPERVISORES", "PROJEÇÃO", "08 MINUTOS - 08:13 HS"],
-    ["APRESENTAÇÃO RESULTADOS MENSAL", "SUPERVISORES", "PROJEÇÃO", "22 MINUTOS - 08:35 HS"],
-    ["PREMIAÇÃO THERMO", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:39 HS"],
-    ["PREMIAÇÃO INDUSTRIALIZADO", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:43 HS"],
-    ["POSITIVAÇÃO DIA 15 E DIA 30", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:47 HS"],
-    ["RESULTADO RECOMPRA", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 08:51 HS"],
-    ["VENDA DE DEPARTAMENTOS", "SUPERVISORES", "PROJEÇÃO", "06 MINUTOS - 08:57 HS"],
-    ["LOGISTICA", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 09:02 HS"],
+    // 03/12/2026: o Edmar mudou para sexta 04/12, das 17:00 às 18:30 — mesmos tempos, horários +9h
+    ["INICIO REUNIÃO", "SUPERVISORES", "VERBAL", "05 MINUTOS - 17:05 HS"],
+    ["APRESENTAÇÃO RESULTADOS ANUAL", "SUPERVISORES", "PROJEÇÃO", "08 MINUTOS - 17:13 HS"],
+    ["APRESENTAÇÃO RESULTADOS MENSAL", "SUPERVISORES", "PROJEÇÃO", "22 MINUTOS - 17:35 HS"],
+    ["PREMIAÇÃO THERMO", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 17:39 HS"],
+    ["PREMIAÇÃO INDUSTRIALIZADO", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 17:43 HS"],
+    ["POSITIVAÇÃO DIA 15 E DIA 30", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 17:47 HS"],
+    ["RESULTADO RECOMPRA", "SUPERVISORES", "PROJEÇÃO", "04 MINUTOS - 17:51 HS"],
+    ["VENDA DE DEPARTAMENTOS", "SUPERVISORES", "PROJEÇÃO", "06 MINUTOS - 17:57 HS"],
+    ["LOGISTICA", "SUPERVISORES", "PROJEÇÃO", "05 MINUTOS - 18:02 HS"],
     // 01/12/2026: Proposta Digital saiu da reunião; os 8 min foram para Excelência (+4, ganhou a soma Out + Nov)
-    // e para Vendedor/Supervisor Destaque (+2 cada) — continua terminando 09:30
-    ["PREMIAÇÃO EXCELÊNCIA (CAMPANHA E RESULTADOS)", "SUPERVISORES", "PROJEÇÃO", "12 MINUTOS - 09:14 HS"],
-    ["VENDEDOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "07 MINUTOS - 09:21 HS"],
-    ["SUPERVISOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "07 MINUTOS - 09:28 HS"],
-    ["ENCERRAMENTO", "SUPERVISORES", "PROJEÇÃO", "02 MINUTOS - 09:30 HS"],
+    // e para Vendedor/Supervisor Destaque (+2 cada) — termina 18:30
+    ["PREMIAÇÃO EXCELÊNCIA (CAMPANHA E RESULTADOS)", "SUPERVISORES", "PROJEÇÃO", "12 MINUTOS - 18:14 HS"],
+    ["VENDEDOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "07 MINUTOS - 18:21 HS"],
+    ["SUPERVISOR DESTAQUE", "SUPERVISORES", "PROJEÇÃO", "07 MINUTOS - 18:28 HS"],
+    ["ENCERRAMENTO", "SUPERVISORES", "PROJEÇÃO", "02 MINUTOS - 18:30 HS"],
   ].map(([oque, quem, como, tempo]) => `
     <tr><td>${oque}</td><td>${quem}</td><td>${como}</td><td>${tempo}</td><td></td></tr>`).join("");
   return `
@@ -927,7 +928,7 @@ function slideCronograma() {
         </div>
         <div class="cronograma-linha2">
           <div class="data">DATA: ${DADOS.data_reuniao || "A DEFINIR"}</div>
-          <div class="horario">HORÁRIO: (08:00 AS 09:30 HS)</div>
+          <div class="horario">HORÁRIO: (17:00 AS 18:30 HS)</div>
         </div>
         <div class="cronograma-linha3">
           <div class="meet">ONLINE · GOOGLE MEET</div>
