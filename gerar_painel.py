@@ -571,6 +571,11 @@ h1, h2, .eyebrow, .destaque-nome, .capa-linha {
   text-shadow: 2px 3px 3px rgba(26,26,26,0.35);
 }
 .premio-logo { max-width: 380px; width: 44%; height: auto; filter: drop-shadow(0 10px 20px rgba(26,26,26,0.15)); }
+.premio-trofeu { height: min(46vh, 380px); width: auto; filter: drop-shadow(0 12px 22px rgba(26,26,26,0.25)); }
+.premio-trofeu-legenda {
+  margin-top: 26px; padding: 10px 34px; border-radius: 999px; background: #1A1A1A; color: #F3C500;
+  font-weight: 800; text-transform: uppercase; letter-spacing: 1px; font-size: clamp(16px, 2vw, 24px);
+}
 
 /* Grade 2x2 do prêmio (ambiente do restaurante): fotos reais extraídas do
    PowerPoint, logos nos quadrantes brancos. O quadrante do buffet corta a
@@ -1781,6 +1786,38 @@ function slideJantarExclusivo() {
     </div>`;
 }
 
+// 04/12/2026 (pedido do Edmar): Vendedor e Supervisor Destaque não ganham mais
+// o jantar — só o troféu. Este slide entra no lugar do Jantar + Ambiente.
+function slidePremioTrofeu(titulo) {
+  const trofeu = `
+    <svg class="premio-trofeu" viewBox="0 0 200 250" role="img" aria-label="Troféu">
+      <defs>
+        <linearGradient id="ouroTrofeu" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#B8860B"/>
+          <stop offset="0.45" stop-color="#FFE066"/>
+          <stop offset="0.7" stop-color="#F3C500"/>
+          <stop offset="1" stop-color="#B8860B"/>
+        </linearGradient>
+      </defs>
+      <path d="M52,44 H24 C24,92 40,108 66,112" fill="none" stroke="url(#ouroTrofeu)" stroke-width="11" stroke-linecap="round"/>
+      <path d="M148,44 H176 C176,92 160,108 134,112" fill="none" stroke="url(#ouroTrofeu)" stroke-width="11" stroke-linecap="round"/>
+      <path d="M48,22 H152 V78 C152,118 128,144 100,144 C72,144 48,118 48,78 Z" fill="url(#ouroTrofeu)"/>
+      <polygon points="100,52 108,72 129,72 112,85 118,105 100,93 82,105 88,85 71,72 92,72" fill="#FFF6C8" opacity="0.9"/>
+      <rect x="90" y="144" width="20" height="34" fill="url(#ouroTrofeu)"/>
+      <rect x="66" y="176" width="68" height="16" rx="4" fill="url(#ouroTrofeu)"/>
+      <rect x="52" y="192" width="96" height="40" rx="5" fill="#1A1A1A"/>
+      <rect x="72" y="203" width="56" height="18" rx="2" fill="url(#ouroTrofeu)"/>
+    </svg>`;
+  return `
+    <div class="slide premio-capa">
+      <div class="logo-topo esq"><img src="__LOGO_URI__" alt="T&amp;T Alimentos"></div>
+      <div class="logo-topo dir"><img src="__LOGO_FRIATO_URI__" alt="Friato Alimentos"></div>
+      <div class="premio-titulo">Premiação<br>${titulo}</div>
+      ${trofeu}
+      <div class="premio-trofeu-legenda">Troféu ${titulo}</div>
+    </div>`;
+}
+
 function slidePremioAmbiente() {
   return `
     <div class="slide premio-grade">
@@ -2106,15 +2143,16 @@ function montarSlidesCompletos(chaveEscolhida) {
     chaveEscolhida || !EXC_SOMA ? "" : slideExcelenciaDesafios(EXC_SOMA, excSomaTxt(), " · Out + Nov"),
     // ...slidesPropostaDigital(chaveEscolhida),  // fora a pedido do Edmar (01/12/2026: "retire a proposta digital")
     slideVendedorDestaqueCapa(),
-    slideJantarExclusivo(),
-    slidePremioAmbiente(),
+    // 04/12/2026 (pedido do Edmar): destaque não ganha mais o jantar, só o troféu
+    // slideJantarExclusivo(), slidePremioAmbiente(),
+    slidePremioTrofeu("Vendedor Destaque"),
     slideResultadoDivisor(),
     slideResultadoReveal(DADOS.vendedor_destaque_auto),
     slideVendedorDestaqueTabela(DADOS.vendedor_destaque_auto),
     slideVendedorDestaqueEstrategia(DADOS.vendedor_destaque_auto),
     slideSupervisorDestaqueCapa(),
-    slideJantarExclusivo(),
-    slidePremioAmbiente(),
+    // slideJantarExclusivo(), slidePremioAmbiente(),  (04/12/2026: só troféu)
+    slidePremioTrofeu("Supervisor Destaque"),
     slideResultadoDivisor(),
     slideSupervisorResultadoReveal(DADOS.supervisor_destaque_auto),
     slideSupervisorDestaqueTabela(DADOS.supervisor_destaque_auto),
